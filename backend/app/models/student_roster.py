@@ -10,6 +10,9 @@ class StudentRoster(Document):
     usn: str
     full_name: str = Field(min_length=2, max_length=150)
     department: str = Field(min_length=2, max_length=100)
+    branch: str | None = None
+    scheme_year: int | None = Field(default=None, ge=2022, le=2025)
+    current_semester: int | None = Field(default=None, ge=1, le=8)
     source: str = "COLLEGE_MASTER"
 
     created_at: datetime = Field(
@@ -30,3 +33,4 @@ class StudentRoster(Document):
                 [("department", ASCENDING)],
             ),
         ]
+
