@@ -1,0 +1,53 @@
+﻿.roster-filters {
+  flex-wrap: wrap;
+}
+
+.roster-department-filter {
+  min-width: 170px;
+  border: 1px solid #dce3ed;
+  background: white;
+  border-radius: 8px;
+  padding: 9px 12px;
+  color: #334155;
+  font: inherit;
+  font-size: 12px;
+}
+
+.roster-table td {
+  vertical-align: middle;
+}
+
+.roster-badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.roster-badge.registered {
+  background: #e7f8ef;
+  color: #13834e;
+}
+
+.roster-badge.not-registered {
+  background: #fff4df;
+  color: #b7791f;
+}
+
+.roster-account-status {
+  display: block;
+  margin-top: 5px;
+  color: #8793a6;
+  font-size: 10px;
+}
+
+@media(max-width: 650px) {
+  .roster-filters {
+    flex-direction: column;
+  }
+
+  .roster-department-filter {
+    height: 42px;
+  }
+}
