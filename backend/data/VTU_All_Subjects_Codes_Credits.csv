@@ -1,0 +1,1047 @@
+﻿Branch Name,VTU Scheme,Semester,Subject Code,Subject Name,Subject Credits,Subject Type,Elective or Mandatory
+CSE,2022,1,22ENG16,Communicative English,1,Core,Mandatory
+CSE,2022,1,22ESC141,Engineering Science Course-I: Introduction to Civil Engineering,3,Core,Elective
+CSE,2022,1,22ESC142,Engineering Science Course-I: Introduction to Electrical Engineering,3,Core,Elective
+CSE,2022,1,22ESC143,Engineering Science Course-I: Introduction to Electronics Engineering,3,Core,Elective
+CSE,2022,1,22ESC144,Engineering Science Course-I: Introduction to Mechanical Engineering,3,Core,Elective
+CSE,2022,1,22ETC15A,Emerging Technology Course-I: Smart Materials & Systems,3,Core,Elective
+CSE,2022,1,22ETC15B,Emerging Technology Course-I: Green Buildings,3,Core,Elective
+CSE,2022,1,22ETC15F,Emerging Technology Course-I: Introduction to Internet of Things,3,Core,Elective
+CSE,2022,1,22ETC15H,Emerging Technology Course-I: Introduction to Cyber Security,3,Core,Elective
+CSE,2022,1,22ICO17,Indian Constitution,1,Core,Elective
+CSE,2022,1,22IDT18,Innovation and Design Thinking,1,Core,Mandatory
+CSE,2022,1,22KBK17,Balake Kannada,1,Core,Elective
+CSE,2022,1,22KSK17,Samskrutika Kannada,1,Core,Elective
+CSE,2022,1,22MATS11,Mathematics for CSE Stream-I,4,Core,Mandatory
+CSE,2022,1,22PHYS12,Physics for CSE Stream,4,Core,Mandatory
+CSE,2022,1,22POP13,Principles of Programming Using C,3,Core,Mandatory
+CSE,2022,2,22CED23,Computer-Aided Engineering Drawing,3,Core,Mandatory
+CSE,2022,2,22CHES22,Chemistry for CSE Stream,4,Core,Mandatory
+CSE,2022,2,22ESC241,Engineering Science Course-II: Introduction to Civil Engineering,3,Core,Elective
+CSE,2022,2,22ESC242,Engineering Science Course-II: Introduction to Electrical Engineering,3,Core,Elective
+CSE,2022,2,22ESC243,Engineering Science Course-II: Introduction to Electronics Engineering,3,Core,Elective
+CSE,2022,2,22ESC244,Engineering Science Course-II: Introduction to Mechanical Engineering,3,Core,Elective
+CSE,2022,2,22ICO27,Indian Constitution,1,Core,Elective
+CSE,2022,2,22KBK27,Balake Kannada,1,Core,Elective
+CSE,2022,2,22KSK27,Samskrutika Kannada,1,Core,Elective
+CSE,2022,2,22MATS21,Mathematics for CSE Stream-II,4,Core,Mandatory
+CSE,2022,2,22PLC25A,Programming Language Course-I: Introduction to Web Programming,3,Core,Elective
+CSE,2022,2,22PLC25B,Programming Language Course-I: Introduction to Python Programming,3,Core,Elective
+CSE,2022,2,22PLC25C,Programming Language Course-I: Basics of Java Programming,3,Core,Elective
+CSE,2022,2,22PLC25D,Programming Language Course-I: Introduction to C++ Programming,3,Core,Elective
+CSE,2022,2,22PWS26,Professional Writing Skills in English,1,Core,Mandatory
+CSE,2022,2,22SFH28,Scientific Foundations of Health,1,Core,Mandatory
+CSE,2022,3,BCS301,Mathematics for Computer Science,4,Core,Mandatory
+CSE,2022,3,BCS302,Digital Design and Computer Organization,4,Core,Mandatory
+CSE,2022,3,BCS303,Operating Systems,4,Core,Mandatory
+CSE,2022,3,BCS304,Data Structures and Applications,3,Core,Mandatory
+CSE,2022,3,BCS306A,Object Oriented Programming with Java,3,Core,Elective
+CSE,2022,3,BCS306B,Object Oriented Programming with C++,3,Core,Elective
+CSE,2022,3,BCS358A,Data Analytics with Excel,1,Lab,Elective
+CSE,2022,3,BCS358B,R Programming,1,Lab,Elective
+CSE,2022,3,BCS358C,Project Management with Git,1,Lab,Elective
+CSE,2022,3,BCS358D,Data Visualization with Python,1,Lab,Elective
+CSE,2022,3,BCSL305,Data Structures Laboratory,1,Lab,Mandatory
+CSE,2022,3,BSCK307,Social Connect and Responsibility,1,Core,Mandatory
+CSE,2022,4,BBOC407,Biology For Engineers,2,Core,Mandatory
+CSE,2022,4,BCS401,Analysis & Design of Algorithms,3,Core,Mandatory
+CSE,2022,4,BCS402,Microcontrollers,4,Core,Mandatory
+CSE,2022,4,BCS403,Database Management Systems,4,Core,Mandatory
+CSE,2022,4,BCS405A,Discrete Mathematical Structures,3,Core,Elective
+CSE,2022,4,BCS405B,Graph Theory,3,Core,Elective
+CSE,2022,4,BCS405C,Optimization Technique,3,Core,Elective
+CSE,2022,4,BCS405D,Linear Algebra,3,Core,Elective
+CSE,2022,4,BCS456A,Green IT and Sustainability,1,Lab,Elective
+CSE,2022,4,BCS456B,Capacity Planning for IT,1,Lab,Elective
+CSE,2022,4,BCS456C,UI/UX Design,1,Lab,Elective
+CSE,2022,4,BCS456D,Technical Writing using LaTeX,1,Lab,Elective
+CSE,2022,4,BCSL404,Analysis & Design of Algorithms Lab,1,Lab,Mandatory
+CSE,2022,4,BUHK408,Universal Human Values Course,1,Core,Mandatory
+CSE,2022,5,BCS501,Software Engineering & Project Management,4,Core,Mandatory
+CSE,2022,5,BCS502,Computer Networks,4,Core,Mandatory
+CSE,2022,5,BCS503,Theory of Computation,4,Core,Mandatory
+CSE,2022,5,BCS515A,Computer Graphics,3,PEC,Elective
+CSE,2022,5,BCS515B,Artificial Intelligence,3,PEC,Elective
+CSE,2022,5,BCS515C,Unix System Programming,3,PEC,Elective
+CSE,2022,5,BCS515D,Distributed Systems,3,PEC,Elective
+CSE,2022,5,BCS586,Mini Project,2,Project,Mandatory
+CSE,2022,5,BCSL504,Web Technology Lab,1,Lab,Mandatory
+CSE,2022,5,BESK508,Environmental Studies,1,Core,Mandatory
+CSE,2022,5,BRMK557,Research Methodology and IPR,3,Core,Mandatory
+CSE,2022,6,BCS601,Cloud Computing (Open Stack / Google),4,Core,Mandatory
+CSE,2022,6,BCS602,Machine Learning,4,Core,Mandatory
+CSE,2022,6,BCS613A,Blockchain Technology,3,PEC,Elective
+CSE,2022,6,BCS613B,Computer Vision,3,PEC,Elective
+CSE,2022,6,BCS613C,Compiler Design,3,PEC,Elective
+CSE,2022,6,BCS613D,Internet of Things,3,PEC,Elective
+CSE,2022,6,BCS654A,Introduction to Data Structures (Open Elective),3,OEC,Elective
+CSE,2022,6,BCS654B,Fundamentals of Operating Systems (Open Elective),3,OEC,Elective
+CSE,2022,6,BCS654C,Mobile Application Development (Open Elective),3,OEC,Elective
+CSE,2022,6,BCS654D,Introduction to Cyber Security (Open Elective),3,OEC,Elective
+CSE,2022,6,BCS657A,Tosca - Automated Software Testing,1,Lab,Elective
+CSE,2022,6,BCS657B,React,1,Lab,Elective
+CSE,2022,6,BCS657C,Generative AI,1,Lab,Elective
+CSE,2022,6,BCS657D,DevOps,1,Lab,Elective
+CSE,2022,6,BCS685,Project Phase I,2,Project,Mandatory
+CSE,2022,6,BCSL606,Machine Learning Lab,1,Lab,Mandatory
+CSE,2022,7,BCS701,Internet of Things,4,Core,Mandatory
+CSE,2022,7,BCS702,Parallel Computing,4,Core,Mandatory
+CSE,2022,7,BCS703,Cryptography & Network Security,4,Core,Mandatory
+CSE,2022,7,BCS714A,Deep Learning,3,PEC,Elective
+CSE,2022,7,BCS714B,Natural Language Processing,3,PEC,Elective
+CSE,2022,7,BCS714C,Software Architecture and Design Patterns,3,PEC,Elective
+CSE,2022,7,BCS714D,NoSQL Database,3,PEC,Elective
+CSE,2022,7,BCS755A,Introduction to Big Data Analytics (Open Elective),3,OEC,Elective
+CSE,2022,7,BCS755B,Programming in Python (Open Elective),3,OEC,Elective
+CSE,2022,7,BCS755C,Introduction to Machine Learning (Open Elective),3,OEC,Elective
+CSE,2022,7,BCS786,Major Project Phase-II,6,Project,Mandatory
+CSE,2022,8,BCS801A,Professional Elective Course (Online / NPTEL),3,PEC,Elective
+CSE,2022,8,BCS802A,Open Elective Course (Online / NPTEL),3,OEC,Elective
+CSE,2022,8,BCS803,Internship (Industry / Research),10,Internship,Mandatory
+CSE,2025,1,1BBKB107,Balake Kannada,1,Core,Elective
+CSE,2025,1,1BENG106,Communicative English,1,Core,Mandatory
+CSE,2025,1,1BESC104A,Engineering Science Course-I: Introduction to Civil Engineering,3,Core,Elective
+CSE,2025,1,1BESC104B,Engineering Science Course-I: Introduction to Electrical Engineering,3,Core,Elective
+CSE,2025,1,1BESC104C,Engineering Science Course-I: Introduction to Electronics & Communication,3,Core,Elective
+CSE,2025,1,1BESC104D,Engineering Science Course-I: Introduction to Mechanical Engineering,3,Core,Elective
+CSE,2025,1,1BETC105F,Emerging Technology Course-I: Introduction to Internet of Things,3,Core,Elective
+CSE,2025,1,1BETC105H,Emerging Technology Course-I: Introduction to Cyber Security,3,Core,Elective
+CSE,2025,1,1BICO107,Indian Constitution,1,Core,Elective
+CSE,2025,1,1BIDT108,Innovation and Design Thinking,1,Core,Mandatory
+CSE,2025,1,1BKSK107,Samskrutika Kannada,1,Core,Elective
+CSE,2025,1,1BMATS101,Mathematics-I for CSE Stream,4,Core,Mandatory
+CSE,2025,1,1BPHYS102,Applied Physics for CSE Stream,4,Core,Mandatory
+CSE,2025,1,1BPOPS103,Principles of Programming Using C,3,Core,Mandatory
+CSE,2025,2,1BBKB207,Balake Kannada,1,Core,Elective
+CSE,2025,2,1BCED203,Computer-Aided Engineering Drawing,3,Core,Mandatory
+CSE,2025,2,1BCHES202,Applied Chemistry for CSE Stream,4,Core,Mandatory
+CSE,2025,2,1BESC204A,Engineering Science Course-II: Introduction to Civil Engineering,3,Core,Elective
+CSE,2025,2,1BESC204B,Engineering Science Course-II: Introduction to Electrical Engineering,3,Core,Elective
+CSE,2025,2,1BESC204C,Engineering Science Course-II: Introduction to Electronics & Communication,3,Core,Elective
+CSE,2025,2,1BESC204D,Engineering Science Course-II: Introduction to Mechanical Engineering,3,Core,Elective
+CSE,2025,2,1BICO207,Indian Constitution,1,Core,Elective
+CSE,2025,2,1BKSK207,Samskrutika Kannada,1,Core,Elective
+CSE,2025,2,1BMATS201,Mathematics-II for CSE Stream,4,Core,Mandatory
+CSE,2025,2,1BPLC205A,Programming Language Course-I: Introduction to Web Programming,3,Core,Elective
+CSE,2025,2,1BPLC205B,Programming Language Course-I: Introduction to Python Programming,3,Core,Elective
+CSE,2025,2,1BPLC205C,Programming Language Course-I: Basics of Java Programming,3,Core,Elective
+CSE,2025,2,1BPLC205D,Programming Language Course-I: Introduction to C++ Programming,3,Core,Elective
+CSE,2025,2,1BPWS206,Professional Writing Skills in English,1,Core,Mandatory
+CSE,2025,2,1BSFH208,Scientific Foundations of Health,1,Core,Mandatory
+CSE,2025,3,1BCP308,Community Project / Societal Project,1,Project,Mandatory
+CSE,2025,3,1BCS302,Object Oriented Programming with Java,4,Core,Mandatory
+CSE,2025,3,1BCS303,Digital Design and Computer Organization,4,Core,Mandatory
+CSE,2025,3,1BCS304,Operating Systems,3,Core,Mandatory
+CSE,2025,3,1BCS305,Data Structures and Applications,3,Core,Mandatory
+CSE,2025,3,1BCSL306,Data Structures Laboratory,1,Lab,Mandatory
+CSE,2025,3,1BCSL307A,Project Management with Git,1,Lab,Elective
+CSE,2025,3,1BCSL307B,Data Analytics with Excel,1,Lab,Elective
+CSE,2025,3,1BCSL307C,Data Visualization with Python,1,Lab,Elective
+CSE,2025,3,1BMATCS301,"Probability, Distributions and Statistics",4,Core,Mandatory
+CSE,2025,4,1BBOC407,Biology For Engineers,2,Core,Mandatory
+CSE,2025,4,1BCS401,Analysis & Design of Algorithms,3,Core,Mandatory
+CSE,2025,4,1BCS402,Microcontrollers & Embedded Systems,4,Core,Mandatory
+CSE,2025,4,1BCS403,Database Management Systems,4,Core,Mandatory
+CSE,2025,4,1BCS405A,Discrete Mathematical Structures,3,Core,Elective
+CSE,2025,4,1BCS405B,Graph Theory & Combinatorics,3,Core,Elective
+CSE,2025,4,1BCS405C,Linear Algebra & Optimization,3,Core,Elective
+CSE,2025,4,1BCSL404,Analysis & Design of Algorithms Lab,1,Lab,Mandatory
+CSE,2025,4,1BCSL406A,UI/UX & Web Design Lab,1,Lab,Elective
+CSE,2025,4,1BCSL406B,Technical Writing using LaTeX,1,Lab,Elective
+CSE,2025,4,1BUHK408,Universal Human Values,1,Core,Mandatory
+CSE,2025,5,1BCS501,Software Engineering & Project Management,4,Core,Mandatory
+CSE,2025,5,1BCS502,Computer Networks,4,Core,Mandatory
+CSE,2025,5,1BCS503,Theory of Computation,4,Core,Mandatory
+CSE,2025,5,1BCS505A,Artificial Intelligence,3,PEC,Elective
+CSE,2025,5,1BCS505B,Computer Graphics & Visualization,3,PEC,Elective
+CSE,2025,5,1BCS505C,Unix System Programming,3,PEC,Elective
+CSE,2025,5,1BCS505D,Distributed Systems,3,PEC,Elective
+CSE,2025,5,1BCSL504,Full Stack Web Technology Lab,1,Lab,Mandatory
+CSE,2025,5,1BESK508,Environmental Studies & Sustainability,1,Core,Mandatory
+CSE,2025,5,1BMP506,Mini Project,2,Project,Mandatory
+CSE,2025,5,1BRMK507,Research Methodology and IPR,3,Core,Mandatory
+CSE,2025,6,1BCS601,Cloud Computing,4,Core,Mandatory
+CSE,2025,6,1BCS602,Machine Learning,4,Core,Mandatory
+CSE,2025,6,1BCS603A,Blockchain Technology,3,PEC,Elective
+CSE,2025,6,1BCS603B,Computer Vision,3,PEC,Elective
+CSE,2025,6,1BCS603C,Compiler Design,3,PEC,Elective
+CSE,2025,6,1BCS603D,Internet of Things,3,PEC,Elective
+CSE,2025,6,1BCS604A,Introduction to Data Structures (Open Elective),3,OEC,Elective
+CSE,2025,6,1BCS604B,Introduction to Cyber Security (Open Elective),3,OEC,Elective
+CSE,2025,6,1BCSL605,Machine Learning Lab,1,Lab,Mandatory
+CSE,2025,6,1BCSL607A,DevOps & CI/CD Lab,1,Lab,Elective
+CSE,2025,6,1BCSL607B,Generative AI Tools Lab,1,Lab,Elective
+CSE,2025,6,1BPJ606,Major Project Phase-I,2,Project,Mandatory
+CSE,2025,7,1BCS701,Internet of Things & Edge Computing,4,Core,Mandatory
+CSE,2025,7,1BCS702,Parallel & High Performance Computing,4,Core,Mandatory
+CSE,2025,7,1BCS703A,Deep Learning,3,PEC,Elective
+CSE,2025,7,1BCS703B,Natural Language Processing,3,PEC,Elective
+CSE,2025,7,1BCS703C,Cryptography & Network Security,3,PEC,Elective
+CSE,2025,7,1BCS704A,Software Architecture & Design Patterns,3,PEC,Elective
+CSE,2025,7,1BCS704B,Quantum Computing,3,PEC,Elective
+CSE,2025,7,1BCS705A,Big Data Analytics (Open Elective),3,OEC,Elective
+CSE,2025,7,1BCS705B,Python Programming (Open Elective),3,OEC,Elective
+CSE,2025,7,1BPJ706,Major Project Phase-II,7,Project,Mandatory
+CSE,2025,8,1BCS801A,Professional Elective Course (Online / NPTEL),3,PEC,Elective
+CSE,2025,8,1BCS802A,Open Elective Course (Online / NPTEL),3,OEC,Elective
+CSE,2025,8,1BINT803,Internship (Industry / Research),10,Internship,Mandatory
+CSE (AIML),2022,1,22ENG16,Communicative English,1,Core,Mandatory
+CSE (AIML),2022,1,22ESC141,Engineering Science Course-I: Introduction to Civil Engineering,3,Core,Elective
+CSE (AIML),2022,1,22ESC142,Engineering Science Course-I: Introduction to Electrical Engineering,3,Core,Elective
+CSE (AIML),2022,1,22ESC143,Engineering Science Course-I: Introduction to Electronics Engineering,3,Core,Elective
+CSE (AIML),2022,1,22ESC144,Engineering Science Course-I: Introduction to Mechanical Engineering,3,Core,Elective
+CSE (AIML),2022,1,22ETC15A,Emerging Technology Course-I: Smart Materials & Systems,3,Core,Elective
+CSE (AIML),2022,1,22ETC15B,Emerging Technology Course-I: Green Buildings,3,Core,Elective
+CSE (AIML),2022,1,22ETC15F,Emerging Technology Course-I: Introduction to Internet of Things,3,Core,Elective
+CSE (AIML),2022,1,22ETC15H,Emerging Technology Course-I: Introduction to Cyber Security,3,Core,Elective
+CSE (AIML),2022,1,22ICO17,Indian Constitution,1,Core,Elective
+CSE (AIML),2022,1,22IDT18,Innovation and Design Thinking,1,Core,Mandatory
+CSE (AIML),2022,1,22KBK17,Balake Kannada,1,Core,Elective
+CSE (AIML),2022,1,22KSK17,Samskrutika Kannada,1,Core,Elective
+CSE (AIML),2022,1,22MATS11,Mathematics for CSE Stream-I,4,Core,Mandatory
+CSE (AIML),2022,1,22PHYS12,Physics for CSE Stream,4,Core,Mandatory
+CSE (AIML),2022,1,22POP13,Principles of Programming Using C,3,Core,Mandatory
+CSE (AIML),2022,2,22CED23,Computer-Aided Engineering Drawing,3,Core,Mandatory
+CSE (AIML),2022,2,22CHES22,Chemistry for CSE Stream,4,Core,Mandatory
+CSE (AIML),2022,2,22ESC241,Engineering Science Course-II: Introduction to Civil Engineering,3,Core,Elective
+CSE (AIML),2022,2,22ESC242,Engineering Science Course-II: Introduction to Electrical Engineering,3,Core,Elective
+CSE (AIML),2022,2,22ESC243,Engineering Science Course-II: Introduction to Electronics Engineering,3,Core,Elective
+CSE (AIML),2022,2,22ESC244,Engineering Science Course-II: Introduction to Mechanical Engineering,3,Core,Elective
+CSE (AIML),2022,2,22ICO27,Indian Constitution,1,Core,Elective
+CSE (AIML),2022,2,22KBK27,Balake Kannada,1,Core,Elective
+CSE (AIML),2022,2,22KSK27,Samskrutika Kannada,1,Core,Elective
+CSE (AIML),2022,2,22MATS21,Mathematics for CSE Stream-II,4,Core,Mandatory
+CSE (AIML),2022,2,22PLC25A,Programming Language Course-I: Introduction to Web Programming,3,Core,Elective
+CSE (AIML),2022,2,22PLC25B,Programming Language Course-I: Introduction to Python Programming,3,Core,Elective
+CSE (AIML),2022,2,22PLC25C,Programming Language Course-I: Basics of Java Programming,3,Core,Elective
+CSE (AIML),2022,2,22PLC25D,Programming Language Course-I: Introduction to C++ Programming,3,Core,Elective
+CSE (AIML),2022,2,22PWS26,Professional Writing Skills in English,1,Core,Mandatory
+CSE (AIML),2022,2,22SFH28,Scientific Foundations of Health,1,Core,Mandatory
+CSE (AIML),2022,3,BCS301,Mathematics for Computer Science,4,Core,Mandatory
+CSE (AIML),2022,3,BCS302,Digital Design and Computer Organization,4,Core,Mandatory
+CSE (AIML),2022,3,BCS303,Operating Systems,4,Core,Mandatory
+CSE (AIML),2022,3,BCS304,Data Structures and Applications,3,Core,Mandatory
+CSE (AIML),2022,3,BCS306A,Object Oriented Programming with Java,3,Core,Elective
+CSE (AIML),2022,3,BCS306B,Object Oriented Programming with C++,3,Core,Elective
+CSE (AIML),2022,3,BCS358A,Data Analytics with Excel,1,Lab,Elective
+CSE (AIML),2022,3,BCS358B,R Programming,1,Lab,Elective
+CSE (AIML),2022,3,BCS358C,Project Management with Git,1,Lab,Elective
+CSE (AIML),2022,3,BCS358D,Data Visualization with Python,1,Lab,Elective
+CSE (AIML),2022,3,BCSL305,Data Structures Laboratory,1,Lab,Mandatory
+CSE (AIML),2022,3,BSCK307,Social Connect and Responsibility,1,Core,Mandatory
+CSE (AIML),2022,4,BAD402,Artificial Intelligence,4,Core,Mandatory
+CSE (AIML),2022,4,BAI456A,Data Visualization Lab,1,Lab,Elective
+CSE (AIML),2022,4,BAI456D,Technical Writing using LaTeX,1,Lab,Elective
+CSE (AIML),2022,4,BBOC407,Biology For Engineers,2,Core,Mandatory
+CSE (AIML),2022,4,BCS401,Analysis & Design of Algorithms,3,Core,Mandatory
+CSE (AIML),2022,4,BCS403,Database Management Systems,4,Core,Mandatory
+CSE (AIML),2022,4,BCS405A,Discrete Mathematical Structures,3,Core,Elective
+CSE (AIML),2022,4,BCS405D,Linear Algebra,3,Core,Elective
+CSE (AIML),2022,4,BCSL404,Analysis & Design of Algorithms Lab,1,Lab,Mandatory
+CSE (AIML),2022,4,BUHK408,Universal Human Values Course,1,Core,Mandatory
+CSE (AIML),2022,5,BAI503,Machine Learning,4,Core,Mandatory
+CSE (AIML),2022,5,BAI515A,Computer Vision,3,PEC,Elective
+CSE (AIML),2022,5,BAI515B,Cloud Computing,3,PEC,Elective
+CSE (AIML),2022,5,BAI515C,Natural Language Processing,3,PEC,Elective
+CSE (AIML),2022,5,BAI515D,Data Mining & Warehousing,3,PEC,Elective
+CSE (AIML),2022,5,BAI586,Mini Project,2,Project,Mandatory
+CSE (AIML),2022,5,BAIL504,Machine Learning Lab,1,Lab,Mandatory
+CSE (AIML),2022,5,BCS501,Software Engineering & Project Management,4,Core,Mandatory
+CSE (AIML),2022,5,BCS502,Computer Networks,4,Core,Mandatory
+CSE (AIML),2022,5,BESK508,Environmental Studies,1,Core,Mandatory
+CSE (AIML),2022,5,BRMK557,Research Methodology and IPR,3,Core,Mandatory
+CSE (AIML),2022,6,BAI601,Natural Language Processing,4,Core,Mandatory
+CSE (AIML),2022,6,BAI602,Deep Learning,4,Core,Mandatory
+CSE (AIML),2022,6,BAI613A,Reinforcement Learning,3,PEC,Elective
+CSE (AIML),2022,6,BAI613B,Big Data Analytics,3,PEC,Elective
+CSE (AIML),2022,6,BAI613C,Internet of Things,3,PEC,Elective
+CSE (AIML),2022,6,BAI613D,Blockchain Technology,3,PEC,Elective
+CSE (AIML),2022,6,BAI654A,Fundamentals of AI & ML (Open Elective),3,OEC,Elective
+CSE (AIML),2022,6,BAI654B,Introduction to Data Science (Open Elective),3,OEC,Elective
+CSE (AIML),2022,6,BAI657A,Generative AI & Prompt Engineering,1,Lab,Elective
+CSE (AIML),2022,6,BAI657B,MLOps Fundamentals,1,Lab,Elective
+CSE (AIML),2022,6,BAI685,Project Phase I,2,Project,Mandatory
+CSE (AIML),2022,6,BAIL606,Deep Learning Lab,1,Lab,Mandatory
+CSE (AIML),2022,7,BAI701,Deep Learning & Reinforcement Learning,4,Core,Mandatory
+CSE (AIML),2022,7,BAI702,Generative AI & Agentic Systems,4,Core,Mandatory
+CSE (AIML),2022,7,BAI703,Big Data Analytics,4,Core,Mandatory
+CSE (AIML),2022,7,BAI714A,Speech & Audio Processing,3,PEC,Elective
+CSE (AIML),2022,7,BAI714B,Explainable AI & Ethics,3,PEC,Elective
+CSE (AIML),2022,7,BAI714C,Robotics & Autonomous Systems,3,PEC,Elective
+CSE (AIML),2022,7,BAI755A,Python for Data Analysis (Open Elective),3,OEC,Elective
+CSE (AIML),2022,7,BAI755B,AI in Healthcare (Open Elective),3,OEC,Elective
+CSE (AIML),2022,7,BAI786,Major Project Phase-II,6,Project,Mandatory
+CSE (AIML),2022,8,BAI801A,Professional Elective Course (Online / NPTEL),3,PEC,Elective
+CSE (AIML),2022,8,BAI802A,Open Elective Course (Online / NPTEL),3,OEC,Elective
+CSE (AIML),2022,8,BAI803,Internship (Industry / Research),10,Internship,Mandatory
+CSE (AIML),2025,1,1BBKB107,Balake Kannada,1,Core,Elective
+CSE (AIML),2025,1,1BENG106,Communicative English,1,Core,Mandatory
+CSE (AIML),2025,1,1BESC104A,Engineering Science Course-I: Introduction to Civil Engineering,3,Core,Elective
+CSE (AIML),2025,1,1BESC104B,Engineering Science Course-I: Introduction to Electrical Engineering,3,Core,Elective
+CSE (AIML),2025,1,1BESC104C,Engineering Science Course-I: Introduction to Electronics & Communication,3,Core,Elective
+CSE (AIML),2025,1,1BESC104D,Engineering Science Course-I: Introduction to Mechanical Engineering,3,Core,Elective
+CSE (AIML),2025,1,1BETC105F,Emerging Technology Course-I: Introduction to Internet of Things,3,Core,Elective
+CSE (AIML),2025,1,1BETC105H,Emerging Technology Course-I: Introduction to Cyber Security,3,Core,Elective
+CSE (AIML),2025,1,1BICO107,Indian Constitution,1,Core,Elective
+CSE (AIML),2025,1,1BIDT108,Innovation and Design Thinking,1,Core,Mandatory
+CSE (AIML),2025,1,1BKSK107,Samskrutika Kannada,1,Core,Elective
+CSE (AIML),2025,1,1BMATS101,Mathematics-I for CSE Stream,4,Core,Mandatory
+CSE (AIML),2025,1,1BPHYS102,Applied Physics for CSE Stream,4,Core,Mandatory
+CSE (AIML),2025,1,1BPOPS103,Principles of Programming Using C,3,Core,Mandatory
+CSE (AIML),2025,2,1BBKB207,Balake Kannada,1,Core,Elective
+CSE (AIML),2025,2,1BCED203,Computer-Aided Engineering Drawing,3,Core,Mandatory
+CSE (AIML),2025,2,1BCHES202,Applied Chemistry for CSE Stream,4,Core,Mandatory
+CSE (AIML),2025,2,1BESC204A,Engineering Science Course-II: Introduction to Civil Engineering,3,Core,Elective
+CSE (AIML),2025,2,1BESC204B,Engineering Science Course-II: Introduction to Electrical Engineering,3,Core,Elective
+CSE (AIML),2025,2,1BESC204C,Engineering Science Course-II: Introduction to Electronics & Communication,3,Core,Elective
+CSE (AIML),2025,2,1BESC204D,Engineering Science Course-II: Introduction to Mechanical Engineering,3,Core,Elective
+CSE (AIML),2025,2,1BICO207,Indian Constitution,1,Core,Elective
+CSE (AIML),2025,2,1BKSK207,Samskrutika Kannada,1,Core,Elective
+CSE (AIML),2025,2,1BMATS201,Mathematics-II for CSE Stream,4,Core,Mandatory
+CSE (AIML),2025,2,1BPLC205A,Programming Language Course-I: Introduction to Web Programming,3,Core,Elective
+CSE (AIML),2025,2,1BPLC205B,Programming Language Course-I: Introduction to Python Programming,3,Core,Elective
+CSE (AIML),2025,2,1BPLC205C,Programming Language Course-I: Basics of Java Programming,3,Core,Elective
+CSE (AIML),2025,2,1BPLC205D,Programming Language Course-I: Introduction to C++ Programming,3,Core,Elective
+CSE (AIML),2025,2,1BPWS206,Professional Writing Skills in English,1,Core,Mandatory
+CSE (AIML),2025,2,1BSFH208,Scientific Foundations of Health,1,Core,Mandatory
+CSE (AIML),2025,3,1BAI302,Object Oriented Programming with Java & Python,4,Core,Mandatory
+CSE (AIML),2025,3,1BAIL307A,Project Management with Git,1,Lab,Elective
+CSE (AIML),2025,3,1BAIL307B,Data Visualization with Python,1,Lab,Elective
+CSE (AIML),2025,3,1BCP308,Community Project / Societal Project,1,Project,Mandatory
+CSE (AIML),2025,3,1BCS303,Digital Design and Computer Organization,4,Core,Mandatory
+CSE (AIML),2025,3,1BCS304,Operating Systems,3,Core,Mandatory
+CSE (AIML),2025,3,1BCS305,Data Structures and Applications,3,Core,Mandatory
+CSE (AIML),2025,3,1BCSL306,Data Structures Laboratory,1,Lab,Mandatory
+CSE (AIML),2025,3,1BMATCS301,"Probability, Distributions and Statistics",4,Core,Mandatory
+CSE (AIML),2025,4,1BAI402,Artificial Intelligence,4,Core,Mandatory
+CSE (AIML),2025,4,1BAIL406A,Statistical Computing with R,1,Lab,Elective
+CSE (AIML),2025,4,1BAIL406B,Technical Writing using LaTeX,1,Lab,Elective
+CSE (AIML),2025,4,1BBOC407,Biology For Engineers,2,Core,Mandatory
+CSE (AIML),2025,4,1BCS401,Analysis & Design of Algorithms,3,Core,Mandatory
+CSE (AIML),2025,4,1BCS403,Database Management Systems,4,Core,Mandatory
+CSE (AIML),2025,4,1BCS405A,Discrete Mathematical Structures,3,Core,Elective
+CSE (AIML),2025,4,1BCS405C,Linear Algebra & Optimization,3,Core,Elective
+CSE (AIML),2025,4,1BCSL404,Analysis & Design of Algorithms Lab,1,Lab,Mandatory
+CSE (AIML),2025,4,1BUHK408,Universal Human Values,1,Core,Mandatory
+CSE (AIML),2025,5,1BAI503,Machine Learning,4,Core,Mandatory
+CSE (AIML),2025,5,1BAI505A,Computer Vision,3,PEC,Elective
+CSE (AIML),2025,5,1BAI505B,Natural Language Processing,3,PEC,Elective
+CSE (AIML),2025,5,1BAI505C,Cloud Computing,3,PEC,Elective
+CSE (AIML),2025,5,1BAIL504,Machine Learning Lab,1,Lab,Mandatory
+CSE (AIML),2025,5,1BCS501,Software Engineering & Project Management,4,Core,Mandatory
+CSE (AIML),2025,5,1BCS502,Computer Networks,4,Core,Mandatory
+CSE (AIML),2025,5,1BESK508,Environmental Studies & Sustainability,1,Core,Mandatory
+CSE (AIML),2025,5,1BMP506,Mini Project,2,Project,Mandatory
+CSE (AIML),2025,5,1BRMK507,Research Methodology and IPR,3,Core,Mandatory
+CSE (AIML),2025,6,1BAI601,Deep Learning,4,Core,Mandatory
+CSE (AIML),2025,6,1BAI602,Natural Language Processing,4,Core,Mandatory
+CSE (AIML),2025,6,1BAI603A,Reinforcement Learning,3,PEC,Elective
+CSE (AIML),2025,6,1BAI603B,Big Data Analytics,3,PEC,Elective
+CSE (AIML),2025,6,1BAI603C,Edge AI & IoT,3,PEC,Elective
+CSE (AIML),2025,6,1BAI604A,Fundamentals of AI & ML (Open Elective),3,OEC,Elective
+CSE (AIML),2025,6,1BAI604B,Introduction to Data Science (Open Elective),3,OEC,Elective
+CSE (AIML),2025,6,1BAIL605,Deep Learning Lab,1,Lab,Mandatory
+CSE (AIML),2025,6,1BAIL607A,Generative AI & Prompt Engineering Lab,1,Lab,Elective
+CSE (AIML),2025,6,1BAIL607B,MLOps & Model Deployment Lab,1,Lab,Elective
+CSE (AIML),2025,6,1BPJ606,Major Project Phase-I,2,Project,Mandatory
+CSE (AIML),2025,7,1BAI701,Generative AI & Large Language Models,4,Core,Mandatory
+CSE (AIML),2025,7,1BAI702,Big Data Analytics,4,Core,Mandatory
+CSE (AIML),2025,7,1BAI703A,Speech & Video Analytics,3,PEC,Elective
+CSE (AIML),2025,7,1BAI703B,Explainable & Responsible AI,3,PEC,Elective
+CSE (AIML),2025,7,1BAI704A,Robotics & Autonomous Systems,3,PEC,Elective
+CSE (AIML),2025,7,1BAI704B,AI Security & Privacy,3,PEC,Elective
+CSE (AIML),2025,7,1BAI705A,Python for AI (Open Elective),3,OEC,Elective
+CSE (AIML),2025,7,1BAI705B,AI in Healthcare (Open Elective),3,OEC,Elective
+CSE (AIML),2025,7,1BPJ706,Major Project Phase-II,7,Project,Mandatory
+CSE (AIML),2025,8,1BAI801A,Professional Elective Course (Online / NPTEL),3,PEC,Elective
+CSE (AIML),2025,8,1BAI802A,Open Elective Course (Online / NPTEL),3,OEC,Elective
+CSE (AIML),2025,8,1BINT803,Internship (Industry / Research),10,Internship,Mandatory
+CSE (DS),2022,1,22ENG16,Communicative English,1,Core,Mandatory
+CSE (DS),2022,1,22ESC141,Engineering Science Course-I: Introduction to Civil Engineering,3,Core,Elective
+CSE (DS),2022,1,22ESC142,Engineering Science Course-I: Introduction to Electrical Engineering,3,Core,Elective
+CSE (DS),2022,1,22ESC143,Engineering Science Course-I: Introduction to Electronics Engineering,3,Core,Elective
+CSE (DS),2022,1,22ESC144,Engineering Science Course-I: Introduction to Mechanical Engineering,3,Core,Elective
+CSE (DS),2022,1,22ETC15A,Emerging Technology Course-I: Smart Materials & Systems,3,Core,Elective
+CSE (DS),2022,1,22ETC15B,Emerging Technology Course-I: Green Buildings,3,Core,Elective
+CSE (DS),2022,1,22ETC15F,Emerging Technology Course-I: Introduction to Internet of Things,3,Core,Elective
+CSE (DS),2022,1,22ETC15H,Emerging Technology Course-I: Introduction to Cyber Security,3,Core,Elective
+CSE (DS),2022,1,22ICO17,Indian Constitution,1,Core,Elective
+CSE (DS),2022,1,22IDT18,Innovation and Design Thinking,1,Core,Mandatory
+CSE (DS),2022,1,22KBK17,Balake Kannada,1,Core,Elective
+CSE (DS),2022,1,22KSK17,Samskrutika Kannada,1,Core,Elective
+CSE (DS),2022,1,22MATS11,Mathematics for CSE Stream-I,4,Core,Mandatory
+CSE (DS),2022,1,22PHYS12,Physics for CSE Stream,4,Core,Mandatory
+CSE (DS),2022,1,22POP13,Principles of Programming Using C,3,Core,Mandatory
+CSE (DS),2022,2,22CED23,Computer-Aided Engineering Drawing,3,Core,Mandatory
+CSE (DS),2022,2,22CHES22,Chemistry for CSE Stream,4,Core,Mandatory
+CSE (DS),2022,2,22ESC241,Engineering Science Course-II: Introduction to Civil Engineering,3,Core,Elective
+CSE (DS),2022,2,22ESC242,Engineering Science Course-II: Introduction to Electrical Engineering,3,Core,Elective
+CSE (DS),2022,2,22ESC243,Engineering Science Course-II: Introduction to Electronics Engineering,3,Core,Elective
+CSE (DS),2022,2,22ESC244,Engineering Science Course-II: Introduction to Mechanical Engineering,3,Core,Elective
+CSE (DS),2022,2,22ICO27,Indian Constitution,1,Core,Elective
+CSE (DS),2022,2,22KBK27,Balake Kannada,1,Core,Elective
+CSE (DS),2022,2,22KSK27,Samskrutika Kannada,1,Core,Elective
+CSE (DS),2022,2,22MATS21,Mathematics for CSE Stream-II,4,Core,Mandatory
+CSE (DS),2022,2,22PLC25A,Programming Language Course-I: Introduction to Web Programming,3,Core,Elective
+CSE (DS),2022,2,22PLC25B,Programming Language Course-I: Introduction to Python Programming,3,Core,Elective
+CSE (DS),2022,2,22PLC25C,Programming Language Course-I: Basics of Java Programming,3,Core,Elective
+CSE (DS),2022,2,22PLC25D,Programming Language Course-I: Introduction to C++ Programming,3,Core,Elective
+CSE (DS),2022,2,22PWS26,Professional Writing Skills in English,1,Core,Mandatory
+CSE (DS),2022,2,22SFH28,Scientific Foundations of Health,1,Core,Mandatory
+CSE (DS),2022,3,BCS301,Mathematics for Computer Science,4,Core,Mandatory
+CSE (DS),2022,3,BCS302,Digital Design and Computer Organization,4,Core,Mandatory
+CSE (DS),2022,3,BCS303,Operating Systems,4,Core,Mandatory
+CSE (DS),2022,3,BCS304,Data Structures and Applications,3,Core,Mandatory
+CSE (DS),2022,3,BCS306A,Object Oriented Programming with Java,3,Core,Elective
+CSE (DS),2022,3,BCS306B,Object Oriented Programming with C++,3,Core,Elective
+CSE (DS),2022,3,BCS358A,Data Analytics with Excel,1,Lab,Elective
+CSE (DS),2022,3,BCS358B,R Programming,1,Lab,Elective
+CSE (DS),2022,3,BCS358C,Project Management with Git,1,Lab,Elective
+CSE (DS),2022,3,BCS358D,Data Visualization with Python,1,Lab,Elective
+CSE (DS),2022,3,BCSL305,Data Structures Laboratory,1,Lab,Mandatory
+CSE (DS),2022,3,BSCK307,Social Connect and Responsibility,1,Core,Mandatory
+CSE (DS),2022,4,BAD402,Artificial Intelligence,4,Core,Mandatory
+CSE (DS),2022,4,BBOC407,Biology For Engineers,2,Core,Mandatory
+CSE (DS),2022,4,BCS401,Analysis & Design of Algorithms,3,Core,Mandatory
+CSE (DS),2022,4,BCS403,Database Management Systems,4,Core,Mandatory
+CSE (DS),2022,4,BCS405A,Discrete Mathematical Structures,3,Core,Elective
+CSE (DS),2022,4,BCS405D,Linear Algebra,3,Core,Elective
+CSE (DS),2022,4,BCSL404,Analysis & Design of Algorithms Lab,1,Lab,Mandatory
+CSE (DS),2022,4,BDS456A,Data Wrangling with R & Python,1,Lab,Elective
+CSE (DS),2022,4,BDS456D,Technical Writing using LaTeX,1,Lab,Elective
+CSE (DS),2022,4,BUHK408,Universal Human Values Course,1,Core,Mandatory
+CSE (DS),2022,5,BCS501,Software Engineering & Project Management,4,Core,Mandatory
+CSE (DS),2022,5,BCS502,Computer Networks,4,Core,Mandatory
+CSE (DS),2022,5,BDS503,Data Warehousing and Data Mining,4,Core,Mandatory
+CSE (DS),2022,5,BDS515A,Statistical Inference for Data Science,3,PEC,Elective
+CSE (DS),2022,5,BDS515B,Cloud Computing,3,PEC,Elective
+CSE (DS),2022,5,BDS515C,NoSQL Databases,3,PEC,Elective
+CSE (DS),2022,5,BDS515D,Social Network Analysis,3,PEC,Elective
+CSE (DS),2022,5,BDS586,Mini Project,2,Project,Mandatory
+CSE (DS),2022,5,BDSL504,Data Analytics Lab,1,Lab,Mandatory
+CSE (DS),2022,5,BESK508,Environmental Studies,1,Core,Mandatory
+CSE (DS),2022,5,BRMK557,Research Methodology and IPR,3,Core,Mandatory
+CSE (DS),2022,6,BCS602,Machine Learning,4,Core,Mandatory
+CSE (DS),2022,6,BDS601,Big Data Analytics,4,Core,Mandatory
+CSE (DS),2022,6,BDS613A,Natural Language Processing,3,PEC,Elective
+CSE (DS),2022,6,BDS613B,Computer Vision,3,PEC,Elective
+CSE (DS),2022,6,BDS613C,Data Security & Privacy,3,PEC,Elective
+CSE (DS),2022,6,BDS613D,Internet of Things,3,PEC,Elective
+CSE (DS),2022,6,BDS654A,Introduction to Data Analytics (Open Elective),3,OEC,Elective
+CSE (DS),2022,6,BDS654B,Fundamentals of Database Systems (Open Elective),3,OEC,Elective
+CSE (DS),2022,6,BDS657A,Tableau & PowerBI Visualization,1,Lab,Elective
+CSE (DS),2022,6,BDS657B,Generative AI for Data Science,1,Lab,Elective
+CSE (DS),2022,6,BDS685,Project Phase I,2,Project,Mandatory
+CSE (DS),2022,6,BDSL606,Big Data & Machine Learning Lab,1,Lab,Mandatory
+CSE (DS),2022,7,BDS701,Deep Learning,4,Core,Mandatory
+CSE (DS),2022,7,BDS702,Business Intelligence & Data Visualization,4,Core,Mandatory
+CSE (DS),2022,7,BDS703,Time Series Analysis and Forecasting,4,Core,Mandatory
+CSE (DS),2022,7,BDS714A,Recommender Systems,3,PEC,Elective
+CSE (DS),2022,7,BDS714B,Stream Data Processing,3,PEC,Elective
+CSE (DS),2022,7,BDS714C,Predictive Analytics,3,PEC,Elective
+CSE (DS),2022,7,BDS755A,Python for Data Science (Open Elective),3,OEC,Elective
+CSE (DS),2022,7,BDS755B,Business Analytics (Open Elective),3,OEC,Elective
+CSE (DS),2022,7,BDS786,Major Project Phase-II,6,Project,Mandatory
+CSE (DS),2022,8,BDS801A,Professional Elective Course (Online / NPTEL),3,PEC,Elective
+CSE (DS),2022,8,BDS802A,Open Elective Course (Online / NPTEL),3,OEC,Elective
+CSE (DS),2022,8,BDS803,Internship (Industry / Research),10,Internship,Mandatory
+CSE (DS),2025,1,1BBKB107,Balake Kannada,1,Core,Elective
+CSE (DS),2025,1,1BENG106,Communicative English,1,Core,Mandatory
+CSE (DS),2025,1,1BESC104A,Engineering Science Course-I: Introduction to Civil Engineering,3,Core,Elective
+CSE (DS),2025,1,1BESC104B,Engineering Science Course-I: Introduction to Electrical Engineering,3,Core,Elective
+CSE (DS),2025,1,1BESC104C,Engineering Science Course-I: Introduction to Electronics & Communication,3,Core,Elective
+CSE (DS),2025,1,1BESC104D,Engineering Science Course-I: Introduction to Mechanical Engineering,3,Core,Elective
+CSE (DS),2025,1,1BETC105F,Emerging Technology Course-I: Introduction to Internet of Things,3,Core,Elective
+CSE (DS),2025,1,1BETC105H,Emerging Technology Course-I: Introduction to Cyber Security,3,Core,Elective
+CSE (DS),2025,1,1BICO107,Indian Constitution,1,Core,Elective
+CSE (DS),2025,1,1BIDT108,Innovation and Design Thinking,1,Core,Mandatory
+CSE (DS),2025,1,1BKSK107,Samskrutika Kannada,1,Core,Elective
+CSE (DS),2025,1,1BMATS101,Mathematics-I for CSE Stream,4,Core,Mandatory
+CSE (DS),2025,1,1BPHYS102,Applied Physics for CSE Stream,4,Core,Mandatory
+CSE (DS),2025,1,1BPOPS103,Principles of Programming Using C,3,Core,Mandatory
+CSE (DS),2025,2,1BBKB207,Balake Kannada,1,Core,Elective
+CSE (DS),2025,2,1BCED203,Computer-Aided Engineering Drawing,3,Core,Mandatory
+CSE (DS),2025,2,1BCHES202,Applied Chemistry for CSE Stream,4,Core,Mandatory
+CSE (DS),2025,2,1BESC204A,Engineering Science Course-II: Introduction to Civil Engineering,3,Core,Elective
+CSE (DS),2025,2,1BESC204B,Engineering Science Course-II: Introduction to Electrical Engineering,3,Core,Elective
+CSE (DS),2025,2,1BESC204C,Engineering Science Course-II: Introduction to Electronics & Communication,3,Core,Elective
+CSE (DS),2025,2,1BESC204D,Engineering Science Course-II: Introduction to Mechanical Engineering,3,Core,Elective
+CSE (DS),2025,2,1BICO207,Indian Constitution,1,Core,Elective
+CSE (DS),2025,2,1BKSK207,Samskrutika Kannada,1,Core,Elective
+CSE (DS),2025,2,1BMATS201,Mathematics-II for CSE Stream,4,Core,Mandatory
+CSE (DS),2025,2,1BPLC205A,Programming Language Course-I: Introduction to Web Programming,3,Core,Elective
+CSE (DS),2025,2,1BPLC205B,Programming Language Course-I: Introduction to Python Programming,3,Core,Elective
+CSE (DS),2025,2,1BPLC205C,Programming Language Course-I: Basics of Java Programming,3,Core,Elective
+CSE (DS),2025,2,1BPLC205D,Programming Language Course-I: Introduction to C++ Programming,3,Core,Elective
+CSE (DS),2025,2,1BPWS206,Professional Writing Skills in English,1,Core,Mandatory
+CSE (DS),2025,2,1BSFH208,Scientific Foundations of Health,1,Core,Mandatory
+CSE (DS),2025,3,1BCDL307A,Project Management with Git,1,Lab,Elective
+CSE (DS),2025,3,1BCDL307B,Data Analytics with Excel,1,Lab,Elective
+CSE (DS),2025,3,1BCP308,Community Project / Societal Project,1,Project,Mandatory
+CSE (DS),2025,3,1BCS302,Object Oriented Programming with Java,4,Core,Mandatory
+CSE (DS),2025,3,1BCS303,Digital Design and Computer Organization,4,Core,Mandatory
+CSE (DS),2025,3,1BCS304,Operating Systems,3,Core,Mandatory
+CSE (DS),2025,3,1BCS305,Data Structures and Applications,3,Core,Mandatory
+CSE (DS),2025,3,1BCSL306,Data Structures Laboratory,1,Lab,Mandatory
+CSE (DS),2025,3,1BMATCS301,"Probability, Distributions and Statistics",4,Core,Mandatory
+CSE (DS),2025,4,1BAI402,Artificial Intelligence,4,Core,Mandatory
+CSE (DS),2025,4,1BBOC407,Biology For Engineers,2,Core,Mandatory
+CSE (DS),2025,4,1BCDL406A,Data Wrangling with R & Python,1,Lab,Elective
+CSE (DS),2025,4,1BCDL406B,Technical Writing using LaTeX,1,Lab,Elective
+CSE (DS),2025,4,1BCS401,Analysis & Design of Algorithms,3,Core,Mandatory
+CSE (DS),2025,4,1BCS403,Database Management Systems,4,Core,Mandatory
+CSE (DS),2025,4,1BCS405A,Discrete Mathematical Structures,3,Core,Elective
+CSE (DS),2025,4,1BCS405C,Linear Algebra & Optimization,3,Core,Elective
+CSE (DS),2025,4,1BCSL404,Analysis & Design of Algorithms Lab,1,Lab,Mandatory
+CSE (DS),2025,4,1BUHK408,Universal Human Values,1,Core,Mandatory
+CSE (DS),2025,5,1BCD503,Data Warehousing and Data Mining,4,Core,Mandatory
+CSE (DS),2025,5,1BCD505A,Statistical Inference for Data Science,3,PEC,Elective
+CSE (DS),2025,5,1BCD505B,NoSQL & Graph Databases,3,PEC,Elective
+CSE (DS),2025,5,1BCD505C,Cloud Computing,3,PEC,Elective
+CSE (DS),2025,5,1BCDL504,Data Analytics Lab,1,Lab,Mandatory
+CSE (DS),2025,5,1BCS501,Software Engineering & Project Management,4,Core,Mandatory
+CSE (DS),2025,5,1BCS502,Computer Networks,4,Core,Mandatory
+CSE (DS),2025,5,1BESK508,Environmental Studies & Sustainability,1,Core,Mandatory
+CSE (DS),2025,5,1BMP506,Mini Project,2,Project,Mandatory
+CSE (DS),2025,5,1BRMK507,Research Methodology and IPR,3,Core,Mandatory
+CSE (DS),2025,6,1BCD601,Big Data Analytics,4,Core,Mandatory
+CSE (DS),2025,6,1BCD603A,Natural Language Processing,3,PEC,Elective
+CSE (DS),2025,6,1BCD603B,Computer Vision,3,PEC,Elective
+CSE (DS),2025,6,1BCD603C,"Data Governance, Security & Privacy",3,PEC,Elective
+CSE (DS),2025,6,1BCD604A,Introduction to Data Analytics (Open Elective),3,OEC,Elective
+CSE (DS),2025,6,1BCD604B,Fundamentals of Database Systems (Open Elective),3,OEC,Elective
+CSE (DS),2025,6,1BCDL605,Big Data & Machine Learning Lab,1,Lab,Mandatory
+CSE (DS),2025,6,1BCDL607A,BI & Data Visualization Lab (PowerBI/Tableau),1,Lab,Elective
+CSE (DS),2025,6,1BCDL607B,Generative AI for Data Analytics Lab,1,Lab,Elective
+CSE (DS),2025,6,1BCS602,Machine Learning,4,Core,Mandatory
+CSE (DS),2025,6,1BPJ606,Major Project Phase-I,2,Project,Mandatory
+CSE (DS),2025,7,1BCD701,Deep Learning,4,Core,Mandatory
+CSE (DS),2025,7,1BCD702,Time Series Analysis and Forecasting,4,Core,Mandatory
+CSE (DS),2025,7,1BCD703A,Recommender Systems,3,PEC,Elective
+CSE (DS),2025,7,1BCD703B,Real-Time Stream Processing,3,PEC,Elective
+CSE (DS),2025,7,1BCD704A,Predictive & Prescriptive Analytics,3,PEC,Elective
+CSE (DS),2025,7,1BCD704B,Social Network & Web Analytics,3,PEC,Elective
+CSE (DS),2025,7,1BCD705A,Python for Data Science (Open Elective),3,OEC,Elective
+CSE (DS),2025,7,1BCD705B,Business Intelligence (Open Elective),3,OEC,Elective
+CSE (DS),2025,7,1BPJ706,Major Project Phase-II,7,Project,Mandatory
+CSE (DS),2025,8,1BCD801A,Professional Elective Course (Online / NPTEL),3,PEC,Elective
+CSE (DS),2025,8,1BCD802A,Open Elective Course (Online / NPTEL),3,OEC,Elective
+CSE (DS),2025,8,1BINT803,Internship (Industry / Research),10,Internship,Mandatory
+ISE,2022,1,22ENG16,Communicative English,1,Core,Mandatory
+ISE,2022,1,22ESC141,Engineering Science Course-I: Introduction to Civil Engineering,3,Core,Elective
+ISE,2022,1,22ESC142,Engineering Science Course-I: Introduction to Electrical Engineering,3,Core,Elective
+ISE,2022,1,22ESC143,Engineering Science Course-I: Introduction to Electronics Engineering,3,Core,Elective
+ISE,2022,1,22ESC144,Engineering Science Course-I: Introduction to Mechanical Engineering,3,Core,Elective
+ISE,2022,1,22ETC15A,Emerging Technology Course-I: Smart Materials & Systems,3,Core,Elective
+ISE,2022,1,22ETC15B,Emerging Technology Course-I: Green Buildings,3,Core,Elective
+ISE,2022,1,22ETC15F,Emerging Technology Course-I: Introduction to Internet of Things,3,Core,Elective
+ISE,2022,1,22ETC15H,Emerging Technology Course-I: Introduction to Cyber Security,3,Core,Elective
+ISE,2022,1,22ICO17,Indian Constitution,1,Core,Elective
+ISE,2022,1,22IDT18,Innovation and Design Thinking,1,Core,Mandatory
+ISE,2022,1,22KBK17,Balake Kannada,1,Core,Elective
+ISE,2022,1,22KSK17,Samskrutika Kannada,1,Core,Elective
+ISE,2022,1,22MATS11,Mathematics for CSE Stream-I,4,Core,Mandatory
+ISE,2022,1,22PHYS12,Physics for CSE Stream,4,Core,Mandatory
+ISE,2022,1,22POP13,Principles of Programming Using C,3,Core,Mandatory
+ISE,2022,2,22CED23,Computer-Aided Engineering Drawing,3,Core,Mandatory
+ISE,2022,2,22CHES22,Chemistry for CSE Stream,4,Core,Mandatory
+ISE,2022,2,22ESC241,Engineering Science Course-II: Introduction to Civil Engineering,3,Core,Elective
+ISE,2022,2,22ESC242,Engineering Science Course-II: Introduction to Electrical Engineering,3,Core,Elective
+ISE,2022,2,22ESC243,Engineering Science Course-II: Introduction to Electronics Engineering,3,Core,Elective
+ISE,2022,2,22ESC244,Engineering Science Course-II: Introduction to Mechanical Engineering,3,Core,Elective
+ISE,2022,2,22ICO27,Indian Constitution,1,Core,Elective
+ISE,2022,2,22KBK27,Balake Kannada,1,Core,Elective
+ISE,2022,2,22KSK27,Samskrutika Kannada,1,Core,Elective
+ISE,2022,2,22MATS21,Mathematics for CSE Stream-II,4,Core,Mandatory
+ISE,2022,2,22PLC25A,Programming Language Course-I: Introduction to Web Programming,3,Core,Elective
+ISE,2022,2,22PLC25B,Programming Language Course-I: Introduction to Python Programming,3,Core,Elective
+ISE,2022,2,22PLC25C,Programming Language Course-I: Basics of Java Programming,3,Core,Elective
+ISE,2022,2,22PLC25D,Programming Language Course-I: Introduction to C++ Programming,3,Core,Elective
+ISE,2022,2,22PWS26,Professional Writing Skills in English,1,Core,Mandatory
+ISE,2022,2,22SFH28,Scientific Foundations of Health,1,Core,Mandatory
+ISE,2022,3,BCS301,Mathematics for Computer Science,4,Core,Mandatory
+ISE,2022,3,BCS302,Digital Design and Computer Organization,4,Core,Mandatory
+ISE,2022,3,BCS303,Operating Systems,4,Core,Mandatory
+ISE,2022,3,BCS304,Data Structures and Applications,3,Core,Mandatory
+ISE,2022,3,BCS306A,Object Oriented Programming with Java,3,Core,Elective
+ISE,2022,3,BCS306B,Object Oriented Programming with C++,3,Core,Elective
+ISE,2022,3,BCS358A,Data Analytics with Excel,1,Lab,Elective
+ISE,2022,3,BCS358B,R Programming,1,Lab,Elective
+ISE,2022,3,BCS358C,Project Management with Git,1,Lab,Elective
+ISE,2022,3,BCS358D,Data Visualization with Python,1,Lab,Elective
+ISE,2022,3,BCSL305,Data Structures Laboratory,1,Lab,Mandatory
+ISE,2022,3,BSCK307,Social Connect and Responsibility,1,Core,Mandatory
+ISE,2022,4,BBOC407,Biology For Engineers,2,Core,Mandatory
+ISE,2022,4,BCS401,Analysis & Design of Algorithms,3,Core,Mandatory
+ISE,2022,4,BCS402,Microcontrollers,4,Core,Mandatory
+ISE,2022,4,BCS403,Database Management Systems,4,Core,Mandatory
+ISE,2022,4,BCS405A,Discrete Mathematical Structures,3,Core,Elective
+ISE,2022,4,BCS405B,Graph Theory,3,Core,Elective
+ISE,2022,4,BCS456C,UI/UX Design,1,Lab,Elective
+ISE,2022,4,BCS456D,Technical Writing using LaTeX,1,Lab,Elective
+ISE,2022,4,BCSL404,Analysis & Design of Algorithms Lab,1,Lab,Mandatory
+ISE,2022,4,BUHK408,Universal Human Values Course,1,Core,Mandatory
+ISE,2022,5,BCS502,Computer Networks,4,Core,Mandatory
+ISE,2022,5,BESK508,Environmental Studies,1,Core,Mandatory
+ISE,2022,5,BIS501,Software Engineering & Project Management,4,Core,Mandatory
+ISE,2022,5,BIS503,Theory of Computation,4,Core,Mandatory
+ISE,2022,5,BIS515A,Data Warehousing & Data Mining,3,PEC,Elective
+ISE,2022,5,BIS515B,Artificial Intelligence,3,PEC,Elective
+ISE,2022,5,BIS515C,Unix System Programming,3,PEC,Elective
+ISE,2022,5,BIS515D,Information Retrieval,3,PEC,Elective
+ISE,2022,5,BIS586,Mini Project,2,Project,Mandatory
+ISE,2022,5,BISL504,Web Technology Lab,1,Lab,Mandatory
+ISE,2022,5,BRMK557,Research Methodology and IPR,3,Core,Mandatory
+ISE,2022,6,BCS602,Machine Learning,4,Core,Mandatory
+ISE,2022,6,BIS601,Full Stack Development,4,Core,Mandatory
+ISE,2022,6,BIS613A,Cloud Computing,3,PEC,Elective
+ISE,2022,6,BIS613B,Software Testing,3,PEC,Elective
+ISE,2022,6,BIS613C,Internet of Things,3,PEC,Elective
+ISE,2022,6,BIS613D,Blockchain Technology,3,PEC,Elective
+ISE,2022,6,BIS654A,Introduction to Data Structures (Open Elective),3,OEC,Elective
+ISE,2022,6,BIS654B,Introduction to Cyber Security (Open Elective),3,OEC,Elective
+ISE,2022,6,BIS657B,React,1,Lab,Elective
+ISE,2022,6,BIS657D,DevOps,1,Lab,Elective
+ISE,2022,6,BIS685,Project Phase I,2,Project,Mandatory
+ISE,2022,6,BISL606,Machine Learning Lab,1,Lab,Mandatory
+ISE,2022,7,BIS701,Big Data Analytics,4,Core,Mandatory
+ISE,2022,7,BIS702,Information & Network Security,4,Core,Mandatory
+ISE,2022,7,BIS703,Parallel Computing,4,Core,Mandatory
+ISE,2022,7,BIS714A,Deep Learning,3,PEC,Elective
+ISE,2022,7,BIS714B,Natural Language Processing,3,PEC,Elective
+ISE,2022,7,BIS714C,Software Architecture & Design Patterns,3,PEC,Elective
+ISE,2022,7,BIS755A,Programming in Python (Open Elective),3,OEC,Elective
+ISE,2022,7,BIS755B,Introduction to Machine Learning (Open Elective),3,OEC,Elective
+ISE,2022,7,BIS786,Major Project Phase-II,6,Project,Mandatory
+ISE,2022,8,BIS801A,Professional Elective Course (Online / NPTEL),3,PEC,Elective
+ISE,2022,8,BIS802A,Open Elective Course (Online / NPTEL),3,OEC,Elective
+ISE,2022,8,BIS803,Internship (Industry / Research),10,Internship,Mandatory
+ISE,2025,1,1BBKB107,Balake Kannada,1,Core,Elective
+ISE,2025,1,1BENG106,Communicative English,1,Core,Mandatory
+ISE,2025,1,1BESC104A,Engineering Science Course-I: Introduction to Civil Engineering,3,Core,Elective
+ISE,2025,1,1BESC104B,Engineering Science Course-I: Introduction to Electrical Engineering,3,Core,Elective
+ISE,2025,1,1BESC104C,Engineering Science Course-I: Introduction to Electronics & Communication,3,Core,Elective
+ISE,2025,1,1BESC104D,Engineering Science Course-I: Introduction to Mechanical Engineering,3,Core,Elective
+ISE,2025,1,1BETC105F,Emerging Technology Course-I: Introduction to Internet of Things,3,Core,Elective
+ISE,2025,1,1BETC105H,Emerging Technology Course-I: Introduction to Cyber Security,3,Core,Elective
+ISE,2025,1,1BICO107,Indian Constitution,1,Core,Elective
+ISE,2025,1,1BIDT108,Innovation and Design Thinking,1,Core,Mandatory
+ISE,2025,1,1BKSK107,Samskrutika Kannada,1,Core,Elective
+ISE,2025,1,1BMATS101,Mathematics-I for CSE Stream,4,Core,Mandatory
+ISE,2025,1,1BPHYS102,Applied Physics for CSE Stream,4,Core,Mandatory
+ISE,2025,1,1BPOPS103,Principles of Programming Using C,3,Core,Mandatory
+ISE,2025,2,1BBKB207,Balake Kannada,1,Core,Elective
+ISE,2025,2,1BCED203,Computer-Aided Engineering Drawing,3,Core,Mandatory
+ISE,2025,2,1BCHES202,Applied Chemistry for CSE Stream,4,Core,Mandatory
+ISE,2025,2,1BESC204A,Engineering Science Course-II: Introduction to Civil Engineering,3,Core,Elective
+ISE,2025,2,1BESC204B,Engineering Science Course-II: Introduction to Electrical Engineering,3,Core,Elective
+ISE,2025,2,1BESC204C,Engineering Science Course-II: Introduction to Electronics & Communication,3,Core,Elective
+ISE,2025,2,1BESC204D,Engineering Science Course-II: Introduction to Mechanical Engineering,3,Core,Elective
+ISE,2025,2,1BICO207,Indian Constitution,1,Core,Elective
+ISE,2025,2,1BKSK207,Samskrutika Kannada,1,Core,Elective
+ISE,2025,2,1BMATS201,Mathematics-II for CSE Stream,4,Core,Mandatory
+ISE,2025,2,1BPLC205A,Programming Language Course-I: Introduction to Web Programming,3,Core,Elective
+ISE,2025,2,1BPLC205B,Programming Language Course-I: Introduction to Python Programming,3,Core,Elective
+ISE,2025,2,1BPLC205C,Programming Language Course-I: Basics of Java Programming,3,Core,Elective
+ISE,2025,2,1BPLC205D,Programming Language Course-I: Introduction to C++ Programming,3,Core,Elective
+ISE,2025,2,1BPWS206,Professional Writing Skills in English,1,Core,Mandatory
+ISE,2025,2,1BSFH208,Scientific Foundations of Health,1,Core,Mandatory
+ISE,2025,3,1BCP308,Community Project / Societal Project,1,Project,Mandatory
+ISE,2025,3,1BCS302,Object Oriented Programming with Java,4,Core,Mandatory
+ISE,2025,3,1BCS303,Digital Design and Computer Organization,4,Core,Mandatory
+ISE,2025,3,1BCS304,Operating Systems,3,Core,Mandatory
+ISE,2025,3,1BCS305,Data Structures and Applications,3,Core,Mandatory
+ISE,2025,3,1BCSL306,Data Structures Laboratory,1,Lab,Mandatory
+ISE,2025,3,1BCSL307A,Project Management with Git,1,Lab,Elective
+ISE,2025,3,1BCSL307B,Data Analytics with Excel,1,Lab,Elective
+ISE,2025,3,1BCSL307C,Data Visualization with Python,1,Lab,Elective
+ISE,2025,3,1BMATCS301,"Probability, Distributions and Statistics",4,Core,Mandatory
+ISE,2025,4,1BBOC407,Biology For Engineers,2,Core,Mandatory
+ISE,2025,4,1BCS401,Analysis & Design of Algorithms,3,Core,Mandatory
+ISE,2025,4,1BCS402,Microcontrollers & Embedded Systems,4,Core,Mandatory
+ISE,2025,4,1BCS403,Database Management Systems,4,Core,Mandatory
+ISE,2025,4,1BCS405A,Discrete Mathematical Structures,3,Core,Elective
+ISE,2025,4,1BCS405B,Graph Theory & Combinatorics,3,Core,Elective
+ISE,2025,4,1BCS405C,Linear Algebra & Optimization,3,Core,Elective
+ISE,2025,4,1BCSL404,Analysis & Design of Algorithms Lab,1,Lab,Mandatory
+ISE,2025,4,1BCSL406A,UI/UX & Web Design Lab,1,Lab,Elective
+ISE,2025,4,1BCSL406B,Technical Writing using LaTeX,1,Lab,Elective
+ISE,2025,4,1BUHK408,Universal Human Values,1,Core,Mandatory
+ISE,2025,5,1BCS501,Software Engineering & Project Management,4,Core,Mandatory
+ISE,2025,5,1BCS502,Computer Networks,4,Core,Mandatory
+ISE,2025,5,1BCS503,Theory of Computation,4,Core,Mandatory
+ISE,2025,5,1BCS505A,Artificial Intelligence,3,PEC,Elective
+ISE,2025,5,1BCS505B,Computer Graphics & Visualization,3,PEC,Elective
+ISE,2025,5,1BCS505C,Unix System Programming,3,PEC,Elective
+ISE,2025,5,1BCS505D,Distributed Systems,3,PEC,Elective
+ISE,2025,5,1BCSL504,Full Stack Web Technology Lab,1,Lab,Mandatory
+ISE,2025,5,1BESK508,Environmental Studies & Sustainability,1,Core,Mandatory
+ISE,2025,5,1BMP506,Mini Project,2,Project,Mandatory
+ISE,2025,5,1BRMK507,Research Methodology and IPR,3,Core,Mandatory
+ISE,2025,6,1BCS601,Cloud Computing,4,Core,Mandatory
+ISE,2025,6,1BCS602,Machine Learning,4,Core,Mandatory
+ISE,2025,6,1BCS603A,Blockchain Technology,3,PEC,Elective
+ISE,2025,6,1BCS603B,Computer Vision,3,PEC,Elective
+ISE,2025,6,1BCS603C,Compiler Design,3,PEC,Elective
+ISE,2025,6,1BCS603D,Internet of Things,3,PEC,Elective
+ISE,2025,6,1BCS604A,Introduction to Data Structures (Open Elective),3,OEC,Elective
+ISE,2025,6,1BCS604B,Introduction to Cyber Security (Open Elective),3,OEC,Elective
+ISE,2025,6,1BCSL605,Machine Learning Lab,1,Lab,Mandatory
+ISE,2025,6,1BCSL607A,DevOps & CI/CD Lab,1,Lab,Elective
+ISE,2025,6,1BCSL607B,Generative AI Tools Lab,1,Lab,Elective
+ISE,2025,6,1BPJ606,Major Project Phase-I,2,Project,Mandatory
+ISE,2025,7,1BCS701,Internet of Things & Edge Computing,4,Core,Mandatory
+ISE,2025,7,1BCS702,Parallel & High Performance Computing,4,Core,Mandatory
+ISE,2025,7,1BCS703A,Deep Learning,3,PEC,Elective
+ISE,2025,7,1BCS703B,Natural Language Processing,3,PEC,Elective
+ISE,2025,7,1BCS703C,Cryptography & Network Security,3,PEC,Elective
+ISE,2025,7,1BCS704A,Software Architecture & Design Patterns,3,PEC,Elective
+ISE,2025,7,1BCS704B,Quantum Computing,3,PEC,Elective
+ISE,2025,7,1BCS705A,Big Data Analytics (Open Elective),3,OEC,Elective
+ISE,2025,7,1BCS705B,Python Programming (Open Elective),3,OEC,Elective
+ISE,2025,7,1BPJ706,Major Project Phase-II,7,Project,Mandatory
+ISE,2025,8,1BCS801A,Professional Elective Course (Online / NPTEL),3,PEC,Elective
+ISE,2025,8,1BCS802A,Open Elective Course (Online / NPTEL),3,OEC,Elective
+ISE,2025,8,1BINT803,Internship (Industry / Research),10,Internship,Mandatory
+ECE,2022,1,22BEE13,Basic Electronics,3,Core,Mandatory
+ECE,2022,1,22ENG16,Communicative English,1,Core,Mandatory
+ECE,2022,1,22ESC141,Engineering Science Course-I: Introduction to Civil Engineering,3,Core,Elective
+ECE,2022,1,22ESC142,Engineering Science Course-I: Introduction to Electrical Engineering,3,Core,Elective
+ECE,2022,1,22ESC144,Engineering Science Course-I: Introduction to Mechanical Engineering,3,Core,Elective
+ECE,2022,1,22ESC145,Engineering Science Course-I: Introduction to C Programming,3,Core,Elective
+ECE,2022,1,22ETC15F,Emerging Technology Course-I: Introduction to Internet of Things,3,Core,Elective
+ECE,2022,1,22ETC15G,Emerging Technology Course-I: Introduction to Embedded Systems,3,Core,Elective
+ECE,2022,1,22ICO17,Indian Constitution,1,Core,Elective
+ECE,2022,1,22IDT18,Innovation and Design Thinking,1,Core,Mandatory
+ECE,2022,1,22KBK17,Balake Kannada,1,Core,Elective
+ECE,2022,1,22KSK17,Samskrutika Kannada,1,Core,Elective
+ECE,2022,1,22MATE11,Mathematics for Electrical & Electronics Stream-I,4,Core,Mandatory
+ECE,2022,1,22PHYE12,Physics for Electrical & Electronics Stream,4,Core,Mandatory
+ECE,2022,2,22CED23,Computer-Aided Engineering Drawing,3,Core,Mandatory
+ECE,2022,2,22CHEE22,Chemistry for Electrical & Electronics Stream,4,Core,Mandatory
+ECE,2022,2,22ESC241,Engineering Science Course-II: Introduction to Civil Engineering,3,Core,Elective
+ECE,2022,2,22ESC242,Engineering Science Course-II: Introduction to Electrical Engineering,3,Core,Elective
+ECE,2022,2,22ESC244,Engineering Science Course-II: Introduction to Mechanical Engineering,3,Core,Elective
+ECE,2022,2,22ESC245,Engineering Science Course-II: Introduction to C Programming,3,Core,Elective
+ECE,2022,2,22ICO27,Indian Constitution,1,Core,Elective
+ECE,2022,2,22KBK27,Balake Kannada,1,Core,Elective
+ECE,2022,2,22KSK27,Samskrutika Kannada,1,Core,Elective
+ECE,2022,2,22MATE21,Mathematics for Electrical & Electronics Stream-II,4,Core,Mandatory
+ECE,2022,2,22PLC25A,Programming Language Course-I: Introduction to Web Programming,3,Core,Elective
+ECE,2022,2,22PLC25B,Programming Language Course-I: Introduction to Python Programming,3,Core,Elective
+ECE,2022,2,22PLC25C,Programming Language Course-I: Basics of Java Programming,3,Core,Elective
+ECE,2022,2,22PLC25D,Programming Language Course-I: Introduction to C++ Programming,3,Core,Elective
+ECE,2022,2,22PWS26,Professional Writing Skills in English,1,Core,Mandatory
+ECE,2022,2,22SFH28,Scientific Foundations of Health,1,Core,Mandatory
+ECE,2022,3,BEC302,Digital System Design using Verilog,4,Core,Mandatory
+ECE,2022,3,BEC303,Electronic Principles and Circuits,4,Core,Mandatory
+ECE,2022,3,BEC304,Network Analysis,3,Core,Mandatory
+ECE,2022,3,BEC306A,Computer Organization and Architecture,3,Core,Elective
+ECE,2022,3,BEC306B,Object Oriented Programming with C++,3,Core,Elective
+ECE,2022,3,BEC306C,Electronic Measurements and Instrumentation,3,Core,Elective
+ECE,2022,3,BEC358A,LabVIEW Programming,1,Lab,Elective
+ECE,2022,3,BEC358B,MATLAB Programming,1,Lab,Elective
+ECE,2022,3,BECL305,Analog and Digital Systems Design Lab,1,Lab,Mandatory
+ECE,2022,3,BMATEC301,AV Mathematics-III (Linear Algebra & Transform Calculus),3,Core,Mandatory
+ECE,2022,3,BSCK307,Social Connect and Responsibility,1,Core,Mandatory
+ECE,2022,4,BBOC407,Biology For Engineers,2,Core,Mandatory
+ECE,2022,4,BEC401,Electromagnetics Theory,3,Core,Mandatory
+ECE,2022,4,BEC402,Principles of Communication Systems,4,Core,Mandatory
+ECE,2022,4,BEC403,Control Systems,4,Core,Mandatory
+ECE,2022,4,BEC405A,Microcontrollers,3,Core,Elective
+ECE,2022,4,BEC405B,Signals and Systems,3,Core,Elective
+ECE,2022,4,BEC405C,Operating Systems,3,Core,Elective
+ECE,2022,4,BEC456A,Microcontrollers Lab,1,Lab,Elective
+ECE,2022,4,BEC456B,PCB Design & Fabrication,1,Lab,Elective
+ECE,2022,4,BECL404,Communication Lab,1,Lab,Mandatory
+ECE,2022,4,BUHK408,Universal Human Values Course,1,Core,Mandatory
+ECE,2022,5,BEC501,Technological Innovation and Management Entrepreneurship,3,Core,Mandatory
+ECE,2022,5,BEC502,Digital Signal Processing,4,Core,Mandatory
+ECE,2022,5,BEC503,Digital Communication,4,Core,Mandatory
+ECE,2022,5,BEC515A,Intelligent Systems and Machine Learning Algorithms,3,PEC,Elective
+ECE,2022,5,BEC515B,Embedded C,3,PEC,Elective
+ECE,2022,5,BEC515C,Digital Switching Systems,3,PEC,Elective
+ECE,2022,5,BEC515D,Satellite and Optical Communication,3,PEC,Elective
+ECE,2022,5,BEC586,Mini Project,2,Project,Mandatory
+ECE,2022,5,BECL504,DSP & Digital Communication Lab,1,Lab,Mandatory
+ECE,2022,5,BESK508,Environmental Studies,1,Core,Mandatory
+ECE,2022,5,BRMK557,Research Methodology and IPR,3,Core,Mandatory
+ECE,2022,6,BEC601,Embedded System Design,4,Core,Mandatory
+ECE,2022,6,BEC602,VLSI Design and Testing,4,Core,Mandatory
+ECE,2022,6,BEC613A,ARM Cortex Processors,3,PEC,Elective
+ECE,2022,6,BEC613B,Digital Image Processing,3,PEC,Elective
+ECE,2022,6,BEC613C,Antennas and Wave Propagation,3,PEC,Elective
+ECE,2022,6,BEC613D,Data Structures using C++,3,PEC,Elective
+ECE,2022,6,BEC654A,Sensors and Signal Conditioning (Open Elective),3,OEC,Elective
+ECE,2022,6,BEC654B,Communication Systems (Open Elective),3,OEC,Elective
+ECE,2022,6,BEC657A,SystemVerilog & UVM,1,Lab,Elective
+ECE,2022,6,BEC657B,IoT Hardware Prototyping,1,Lab,Elective
+ECE,2022,6,BEC685,Project Phase I,2,Project,Mandatory
+ECE,2022,6,BECL606,VLSI and Embedded Systems Lab,1,Lab,Mandatory
+ECE,2022,7,BEC701,Microwave Engineering and Antenna Theory,4,Core,Mandatory
+ECE,2022,7,BEC702,Computer Networks and Protocols,4,Core,Mandatory
+ECE,2022,7,BEC703,Wireless and Cellular Communication,4,Core,Mandatory
+ECE,2022,7,BEC714A,IoT and Wireless Sensor Networks,3,PEC,Elective
+ECE,2022,7,BEC714B,Automotive Electronics,3,PEC,Elective
+ECE,2022,7,BEC714C,Radar Engineering,3,PEC,Elective
+ECE,2022,7,BEC714D,Low Power VLSI Design,3,PEC,Elective
+ECE,2022,7,BEC755A,Consumer Electronics (Open Elective),3,OEC,Elective
+ECE,2022,7,BEC755B,Introduction to Embedded Systems (Open Elective),3,OEC,Elective
+ECE,2022,7,BEC786,Major Project Phase-II,6,Project,Mandatory
+ECE,2022,8,BEC801A,Professional Elective Course (Online / NPTEL),3,PEC,Elective
+ECE,2022,8,BEC802A,Open Elective Course (Online / NPTEL),3,OEC,Elective
+ECE,2022,8,BEC803,Internship (Industry / Research),10,Internship,Mandatory
+ECE,2025,1,1BBEE103,Basic Electronics,3,Core,Mandatory
+ECE,2025,1,1BBKB107,Balake Kannada,1,Core,Elective
+ECE,2025,1,1BENG106,Communicative English,1,Core,Mandatory
+ECE,2025,1,1BESC104A,Engineering Science Course-I: Introduction to Civil Engineering,3,Core,Elective
+ECE,2025,1,1BESC104B,Engineering Science Course-I: Introduction to Electrical Engineering,3,Core,Elective
+ECE,2025,1,1BESC104D,Engineering Science Course-I: Introduction to Mechanical Engineering,3,Core,Elective
+ECE,2025,1,1BESC104E,Engineering Science Course-I: Introduction to C Programming,3,Core,Elective
+ECE,2025,1,1BETC105F,Emerging Technology Course-I: Introduction to Internet of Things,3,Core,Elective
+ECE,2025,1,1BETC105G,Emerging Technology Course-I: Introduction to Embedded Systems,3,Core,Elective
+ECE,2025,1,1BICO107,Indian Constitution,1,Core,Elective
+ECE,2025,1,1BIDT108,Innovation and Design Thinking,1,Core,Mandatory
+ECE,2025,1,1BKSK107,Samskrutika Kannada,1,Core,Elective
+ECE,2025,1,1BMATE101,Mathematics-I for Electrical & Electronics Stream,4,Core,Mandatory
+ECE,2025,1,1BPHYE102,Applied Physics for Electrical & Electronics Stream,4,Core,Mandatory
+ECE,2025,2,1BBKB207,Balake Kannada,1,Core,Elective
+ECE,2025,2,1BCED203,Computer-Aided Engineering Drawing,3,Core,Mandatory
+ECE,2025,2,1BCHEE202,Applied Chemistry for Electrical & Electronics Stream,4,Core,Mandatory
+ECE,2025,2,1BESC204A,Engineering Science Course-II: Introduction to Civil Engineering,3,Core,Elective
+ECE,2025,2,1BESC204B,Engineering Science Course-II: Introduction to Electrical Engineering,3,Core,Elective
+ECE,2025,2,1BESC204D,Engineering Science Course-II: Introduction to Mechanical Engineering,3,Core,Elective
+ECE,2025,2,1BESC204E,Engineering Science Course-II: Introduction to C Programming,3,Core,Elective
+ECE,2025,2,1BICO207,Indian Constitution,1,Core,Elective
+ECE,2025,2,1BKSK207,Samskrutika Kannada,1,Core,Elective
+ECE,2025,2,1BMATE201,Mathematics-II for Electrical & Electronics Stream,4,Core,Mandatory
+ECE,2025,2,1BPLC205A,Programming Language Course-I: Introduction to Web Programming,3,Core,Elective
+ECE,2025,2,1BPLC205B,Programming Language Course-I: Introduction to Python Programming,3,Core,Elective
+ECE,2025,2,1BPLC205C,Programming Language Course-I: Basics of Java Programming,3,Core,Elective
+ECE,2025,2,1BPLC205D,Programming Language Course-I: Introduction to C++ Programming,3,Core,Elective
+ECE,2025,2,1BPWS206,Professional Writing Skills in English,1,Core,Mandatory
+ECE,2025,2,1BSFH208,Scientific Foundations of Health,1,Core,Mandatory
+ECE,2025,3,1BCP308,Community Project / Societal Project,1,Project,Mandatory
+ECE,2025,3,1BEC302,Digital System Design using Verilog,4,Core,Mandatory
+ECE,2025,3,1BEC303,Electronic Principles and Circuits,4,Core,Mandatory
+ECE,2025,3,1BEC304,Network Analysis,3,Core,Mandatory
+ECE,2025,3,1BEC306A,Computer Organization and Architecture,3,Core,Elective
+ECE,2025,3,1BEC306B,Object Oriented Programming with C++,3,Core,Elective
+ECE,2025,3,1BECL305,Analog and Digital Systems Design Lab,1,Lab,Mandatory
+ECE,2025,3,1BECL307A,MATLAB & Simulink Programming,1,Lab,Elective
+ECE,2025,3,1BECL307B,LabVIEW Programming,1,Lab,Elective
+ECE,2025,3,1BMATEC301,"Transform Calculus, Fourier Series & Numerical Techniques",3,Core,Mandatory
+ECE,2025,4,1BBOC407,Biology For Engineers,2,Core,Mandatory
+ECE,2025,4,1BEC401,Electromagnetics Theory,3,Core,Mandatory
+ECE,2025,4,1BEC402,Principles of Communication Systems,4,Core,Mandatory
+ECE,2025,4,1BEC403,Control Systems,4,Core,Mandatory
+ECE,2025,4,1BEC405A,Microcontrollers,3,Core,Elective
+ECE,2025,4,1BEC405B,Signals and Systems,3,Core,Elective
+ECE,2025,4,1BECL404,Communication Lab,1,Lab,Mandatory
+ECE,2025,4,1BECL406A,Microcontrollers & Interfacing Lab,1,Lab,Elective
+ECE,2025,4,1BECL406B,PCB Design & Fabrication Lab,1,Lab,Elective
+ECE,2025,4,1BUHK408,Universal Human Values,1,Core,Mandatory
+ECE,2025,5,1BEC501,Technological Innovation and Management Entrepreneurship,3,Core,Mandatory
+ECE,2025,5,1BEC502,Digital Signal Processing,4,Core,Mandatory
+ECE,2025,5,1BEC503,Digital Communication,4,Core,Mandatory
+ECE,2025,5,1BEC505A,Intelligent Systems and Machine Learning,3,PEC,Elective
+ECE,2025,5,1BEC505B,Embedded C Programming,3,PEC,Elective
+ECE,2025,5,1BEC505C,Satellite and Optical Communication,3,PEC,Elective
+ECE,2025,5,1BECL504,DSP & Digital Communication Lab,1,Lab,Mandatory
+ECE,2025,5,1BESK508,Environmental Studies & Sustainability,1,Core,Mandatory
+ECE,2025,5,1BMP506,Mini Project,2,Project,Mandatory
+ECE,2025,5,1BRMK507,Research Methodology and IPR,3,Core,Mandatory
+ECE,2025,6,1BEC601,Embedded System Design,4,Core,Mandatory
+ECE,2025,6,1BEC602,VLSI Design and Testing,4,Core,Mandatory
+ECE,2025,6,1BEC603A,ARM Cortex Processors,3,PEC,Elective
+ECE,2025,6,1BEC603B,Digital Image & Video Processing,3,PEC,Elective
+ECE,2025,6,1BEC603C,Antennas and Wave Propagation,3,PEC,Elective
+ECE,2025,6,1BEC604A,Sensors and Signal Conditioning (Open Elective),3,OEC,Elective
+ECE,2025,6,1BEC604B,Fundamentals of Communication Systems (Open Elective),3,OEC,Elective
+ECE,2025,6,1BECL605,VLSI and Embedded Systems Lab,1,Lab,Mandatory
+ECE,2025,6,1BECL607A,SystemVerilog & UVM Lab,1,Lab,Elective
+ECE,2025,6,1BECL607B,Edge AI & IoT Hardware Lab,1,Lab,Elective
+ECE,2025,6,1BPJ606,Major Project Phase-I,2,Project,Mandatory
+ECE,2025,7,1BEC701,Microwave Engineering and Antenna Theory,4,Core,Mandatory
+ECE,2025,7,1BEC702,Wireless & 5G/6G Cellular Communication,4,Core,Mandatory
+ECE,2025,7,1BEC703A,IoT and Wireless Sensor Networks,3,PEC,Elective
+ECE,2025,7,1BEC703B,Automotive Electronics,3,PEC,Elective
+ECE,2025,7,1BEC704A,Low Power VLSI Design,3,PEC,Elective
+ECE,2025,7,1BEC704B,Computer Networks & Protocols,3,PEC,Elective
+ECE,2025,7,1BEC705A,Consumer Electronics (Open Elective),3,OEC,Elective
+ECE,2025,7,1BEC705B,Introduction to Embedded Systems (Open Elective),3,OEC,Elective
+ECE,2025,7,1BPJ706,Major Project Phase-II,7,Project,Mandatory
+ECE,2025,8,1BEC801A,Professional Elective Course (Online / NPTEL),3,PEC,Elective
+ECE,2025,8,1BEC802A,Open Elective Course (Online / NPTEL),3,OEC,Elective
+ECE,2025,8,1BINT803,Internship (Industry / Research),10,Internship,Mandatory
+AIML,2022,1,22ENG16,Communicative English,1,Core,Mandatory
+AIML,2022,1,22ESC141,Engineering Science Course-I: Introduction to Civil Engineering,3,Core,Elective
+AIML,2022,1,22ESC142,Engineering Science Course-I: Introduction to Electrical Engineering,3,Core,Elective
+AIML,2022,1,22ESC143,Engineering Science Course-I: Introduction to Electronics Engineering,3,Core,Elective
+AIML,2022,1,22ESC144,Engineering Science Course-I: Introduction to Mechanical Engineering,3,Core,Elective
+AIML,2022,1,22ETC15A,Emerging Technology Course-I: Smart Materials & Systems,3,Core,Elective
+AIML,2022,1,22ETC15B,Emerging Technology Course-I: Green Buildings,3,Core,Elective
+AIML,2022,1,22ETC15F,Emerging Technology Course-I: Introduction to Internet of Things,3,Core,Elective
+AIML,2022,1,22ETC15H,Emerging Technology Course-I: Introduction to Cyber Security,3,Core,Elective
+AIML,2022,1,22ICO17,Indian Constitution,1,Core,Elective
+AIML,2022,1,22IDT18,Innovation and Design Thinking,1,Core,Mandatory
+AIML,2022,1,22KBK17,Balake Kannada,1,Core,Elective
+AIML,2022,1,22KSK17,Samskrutika Kannada,1,Core,Elective
+AIML,2022,1,22MATS11,Mathematics for CSE Stream-I,4,Core,Mandatory
+AIML,2022,1,22PHYS12,Physics for CSE Stream,4,Core,Mandatory
+AIML,2022,1,22POP13,Principles of Programming Using C,3,Core,Mandatory
+AIML,2022,2,22CED23,Computer-Aided Engineering Drawing,3,Core,Mandatory
+AIML,2022,2,22CHES22,Chemistry for CSE Stream,4,Core,Mandatory
+AIML,2022,2,22ESC241,Engineering Science Course-II: Introduction to Civil Engineering,3,Core,Elective
+AIML,2022,2,22ESC242,Engineering Science Course-II: Introduction to Electrical Engineering,3,Core,Elective
+AIML,2022,2,22ESC243,Engineering Science Course-II: Introduction to Electronics Engineering,3,Core,Elective
+AIML,2022,2,22ESC244,Engineering Science Course-II: Introduction to Mechanical Engineering,3,Core,Elective
+AIML,2022,2,22ICO27,Indian Constitution,1,Core,Elective
+AIML,2022,2,22KBK27,Balake Kannada,1,Core,Elective
+AIML,2022,2,22KSK27,Samskrutika Kannada,1,Core,Elective
+AIML,2022,2,22MATS21,Mathematics for CSE Stream-II,4,Core,Mandatory
+AIML,2022,2,22PLC25A,Programming Language Course-I: Introduction to Web Programming,3,Core,Elective
+AIML,2022,2,22PLC25B,Programming Language Course-I: Introduction to Python Programming,3,Core,Elective
+AIML,2022,2,22PLC25C,Programming Language Course-I: Basics of Java Programming,3,Core,Elective
+AIML,2022,2,22PLC25D,Programming Language Course-I: Introduction to C++ Programming,3,Core,Elective
+AIML,2022,2,22PWS26,Professional Writing Skills in English,1,Core,Mandatory
+AIML,2022,2,22SFH28,Scientific Foundations of Health,1,Core,Mandatory
+AIML,2022,3,BCS301,Mathematics for Computer Science,4,Core,Mandatory
+AIML,2022,3,BCS302,Digital Design and Computer Organization,4,Core,Mandatory
+AIML,2022,3,BCS303,Operating Systems,4,Core,Mandatory
+AIML,2022,3,BCS304,Data Structures and Applications,3,Core,Mandatory
+AIML,2022,3,BCS306A,Object Oriented Programming with Java,3,Core,Elective
+AIML,2022,3,BCS306B,Object Oriented Programming with C++,3,Core,Elective
+AIML,2022,3,BCS358A,Data Analytics with Excel,1,Lab,Elective
+AIML,2022,3,BCS358B,R Programming,1,Lab,Elective
+AIML,2022,3,BCS358C,Project Management with Git,1,Lab,Elective
+AIML,2022,3,BCS358D,Data Visualization with Python,1,Lab,Elective
+AIML,2022,3,BCSL305,Data Structures Laboratory,1,Lab,Mandatory
+AIML,2022,3,BSCK307,Social Connect and Responsibility,1,Core,Mandatory
+AIML,2022,4,BAD402,Artificial Intelligence,4,Core,Mandatory
+AIML,2022,4,BAI456A,Data Visualization Lab,1,Lab,Elective
+AIML,2022,4,BAI456D,Technical Writing using LaTeX,1,Lab,Elective
+AIML,2022,4,BBOC407,Biology For Engineers,2,Core,Mandatory
+AIML,2022,4,BCS401,Analysis & Design of Algorithms,3,Core,Mandatory
+AIML,2022,4,BCS403,Database Management Systems,4,Core,Mandatory
+AIML,2022,4,BCS405A,Discrete Mathematical Structures,3,Core,Elective
+AIML,2022,4,BCS405D,Linear Algebra,3,Core,Elective
+AIML,2022,4,BCSL404,Analysis & Design of Algorithms Lab,1,Lab,Mandatory
+AIML,2022,4,BUHK408,Universal Human Values Course,1,Core,Mandatory
+AIML,2022,5,BAI503,Machine Learning,4,Core,Mandatory
+AIML,2022,5,BAI515A,Computer Vision,3,PEC,Elective
+AIML,2022,5,BAI515B,Cloud Computing,3,PEC,Elective
+AIML,2022,5,BAI515C,Natural Language Processing,3,PEC,Elective
+AIML,2022,5,BAI515D,Data Mining & Warehousing,3,PEC,Elective
+AIML,2022,5,BAI586,Mini Project,2,Project,Mandatory
+AIML,2022,5,BAIL504,Machine Learning Lab,1,Lab,Mandatory
+AIML,2022,5,BCS501,Software Engineering & Project Management,4,Core,Mandatory
+AIML,2022,5,BCS502,Computer Networks,4,Core,Mandatory
+AIML,2022,5,BESK508,Environmental Studies,1,Core,Mandatory
+AIML,2022,5,BRMK557,Research Methodology and IPR,3,Core,Mandatory
+AIML,2022,6,BAI601,Natural Language Processing,4,Core,Mandatory
+AIML,2022,6,BAI602,Deep Learning,4,Core,Mandatory
+AIML,2022,6,BAI613A,Reinforcement Learning,3,PEC,Elective
+AIML,2022,6,BAI613B,Big Data Analytics,3,PEC,Elective
+AIML,2022,6,BAI613C,Internet of Things,3,PEC,Elective
+AIML,2022,6,BAI613D,Blockchain Technology,3,PEC,Elective
+AIML,2022,6,BAI654A,Fundamentals of AI & ML (Open Elective),3,OEC,Elective
+AIML,2022,6,BAI654B,Introduction to Data Science (Open Elective),3,OEC,Elective
+AIML,2022,6,BAI657A,Generative AI & Prompt Engineering,1,Lab,Elective
+AIML,2022,6,BAI657B,MLOps Fundamentals,1,Lab,Elective
+AIML,2022,6,BAI685,Project Phase I,2,Project,Mandatory
+AIML,2022,6,BAIL606,Deep Learning Lab,1,Lab,Mandatory
+AIML,2022,7,BAI701,Deep Learning & Reinforcement Learning,4,Core,Mandatory
+AIML,2022,7,BAI702,Generative AI & Agentic Systems,4,Core,Mandatory
+AIML,2022,7,BAI703,Big Data Analytics,4,Core,Mandatory
+AIML,2022,7,BAI714A,Speech & Audio Processing,3,PEC,Elective
+AIML,2022,7,BAI714B,Explainable AI & Ethics,3,PEC,Elective
+AIML,2022,7,BAI714C,Robotics & Autonomous Systems,3,PEC,Elective
+AIML,2022,7,BAI755A,Python for Data Analysis (Open Elective),3,OEC,Elective
+AIML,2022,7,BAI755B,AI in Healthcare (Open Elective),3,OEC,Elective
+AIML,2022,7,BAI786,Major Project Phase-II,6,Project,Mandatory
+AIML,2022,8,BAI801A,Professional Elective Course (Online / NPTEL),3,PEC,Elective
+AIML,2022,8,BAI802A,Open Elective Course (Online / NPTEL),3,OEC,Elective
+AIML,2022,8,BAI803,Internship (Industry / Research),10,Internship,Mandatory
+AIML,2025,1,1BBKB107,Balake Kannada,1,Core,Elective
+AIML,2025,1,1BENG106,Communicative English,1,Core,Mandatory
+AIML,2025,1,1BESC104A,Engineering Science Course-I: Introduction to Civil Engineering,3,Core,Elective
+AIML,2025,1,1BESC104B,Engineering Science Course-I: Introduction to Electrical Engineering,3,Core,Elective
+AIML,2025,1,1BESC104C,Engineering Science Course-I: Introduction to Electronics & Communication,3,Core,Elective
+AIML,2025,1,1BESC104D,Engineering Science Course-I: Introduction to Mechanical Engineering,3,Core,Elective
+AIML,2025,1,1BETC105F,Emerging Technology Course-I: Introduction to Internet of Things,3,Core,Elective
+AIML,2025,1,1BETC105H,Emerging Technology Course-I: Introduction to Cyber Security,3,Core,Elective
+AIML,2025,1,1BICO107,Indian Constitution,1,Core,Elective
+AIML,2025,1,1BIDT108,Innovation and Design Thinking,1,Core,Mandatory
+AIML,2025,1,1BKSK107,Samskrutika Kannada,1,Core,Elective
+AIML,2025,1,1BMATS101,Mathematics-I for CSE Stream,4,Core,Mandatory
+AIML,2025,1,1BPHYS102,Applied Physics for CSE Stream,4,Core,Mandatory
+AIML,2025,1,1BPOPS103,Principles of Programming Using C,3,Core,Mandatory
+AIML,2025,2,1BBKB207,Balake Kannada,1,Core,Elective
+AIML,2025,2,1BCED203,Computer-Aided Engineering Drawing,3,Core,Mandatory
+AIML,2025,2,1BCHES202,Applied Chemistry for CSE Stream,4,Core,Mandatory
+AIML,2025,2,1BESC204A,Engineering Science Course-II: Introduction to Civil Engineering,3,Core,Elective
+AIML,2025,2,1BESC204B,Engineering Science Course-II: Introduction to Electrical Engineering,3,Core,Elective
+AIML,2025,2,1BESC204C,Engineering Science Course-II: Introduction to Electronics & Communication,3,Core,Elective
+AIML,2025,2,1BESC204D,Engineering Science Course-II: Introduction to Mechanical Engineering,3,Core,Elective
+AIML,2025,2,1BICO207,Indian Constitution,1,Core,Elective
+AIML,2025,2,1BKSK207,Samskrutika Kannada,1,Core,Elective
+AIML,2025,2,1BMATS201,Mathematics-II for CSE Stream,4,Core,Mandatory
+AIML,2025,2,1BPLC205A,Programming Language Course-I: Introduction to Web Programming,3,Core,Elective
+AIML,2025,2,1BPLC205B,Programming Language Course-I: Introduction to Python Programming,3,Core,Elective
+AIML,2025,2,1BPLC205C,Programming Language Course-I: Basics of Java Programming,3,Core,Elective
+AIML,2025,2,1BPLC205D,Programming Language Course-I: Introduction to C++ Programming,3,Core,Elective
+AIML,2025,2,1BPWS206,Professional Writing Skills in English,1,Core,Mandatory
+AIML,2025,2,1BSFH208,Scientific Foundations of Health,1,Core,Mandatory
+AIML,2025,3,1BAI302,Object Oriented Programming with Java & Python,4,Core,Mandatory
+AIML,2025,3,1BAIL307A,Project Management with Git,1,Lab,Elective
+AIML,2025,3,1BAIL307B,Data Visualization with Python,1,Lab,Elective
+AIML,2025,3,1BCP308,Community Project / Societal Project,1,Project,Mandatory
+AIML,2025,3,1BCS303,Digital Design and Computer Organization,4,Core,Mandatory
+AIML,2025,3,1BCS304,Operating Systems,3,Core,Mandatory
+AIML,2025,3,1BCS305,Data Structures and Applications,3,Core,Mandatory
+AIML,2025,3,1BCSL306,Data Structures Laboratory,1,Lab,Mandatory
+AIML,2025,3,1BMATCS301,"Probability, Distributions and Statistics",4,Core,Mandatory
+AIML,2025,4,1BAI402,Artificial Intelligence,4,Core,Mandatory
+AIML,2025,4,1BAIL406A,Statistical Computing with R,1,Lab,Elective
+AIML,2025,4,1BAIL406B,Technical Writing using LaTeX,1,Lab,Elective
+AIML,2025,4,1BBOC407,Biology For Engineers,2,Core,Mandatory
+AIML,2025,4,1BCS401,Analysis & Design of Algorithms,3,Core,Mandatory
+AIML,2025,4,1BCS403,Database Management Systems,4,Core,Mandatory
+AIML,2025,4,1BCS405A,Discrete Mathematical Structures,3,Core,Elective
+AIML,2025,4,1BCS405C,Linear Algebra & Optimization,3,Core,Elective
+AIML,2025,4,1BCSL404,Analysis & Design of Algorithms Lab,1,Lab,Mandatory
+AIML,2025,4,1BUHK408,Universal Human Values,1,Core,Mandatory
+AIML,2025,5,1BAI503,Machine Learning,4,Core,Mandatory
+AIML,2025,5,1BAI505A,Computer Vision,3,PEC,Elective
+AIML,2025,5,1BAI505B,Natural Language Processing,3,PEC,Elective
+AIML,2025,5,1BAI505C,Cloud Computing,3,PEC,Elective
+AIML,2025,5,1BAIL504,Machine Learning Lab,1,Lab,Mandatory
+AIML,2025,5,1BCS501,Software Engineering & Project Management,4,Core,Mandatory
+AIML,2025,5,1BCS502,Computer Networks,4,Core,Mandatory
+AIML,2025,5,1BESK508,Environmental Studies & Sustainability,1,Core,Mandatory
+AIML,2025,5,1BMP506,Mini Project,2,Project,Mandatory
+AIML,2025,5,1BRMK507,Research Methodology and IPR,3,Core,Mandatory
+AIML,2025,6,1BAI601,Deep Learning,4,Core,Mandatory
+AIML,2025,6,1BAI602,Natural Language Processing,4,Core,Mandatory
+AIML,2025,6,1BAI603A,Reinforcement Learning,3,PEC,Elective
+AIML,2025,6,1BAI603B,Big Data Analytics,3,PEC,Elective
+AIML,2025,6,1BAI603C,Edge AI & IoT,3,PEC,Elective
+AIML,2025,6,1BAI604A,Fundamentals of AI & ML (Open Elective),3,OEC,Elective
+AIML,2025,6,1BAI604B,Introduction to Data Science (Open Elective),3,OEC,Elective
+AIML,2025,6,1BAIL605,Deep Learning Lab,1,Lab,Mandatory
+AIML,2025,6,1BAIL607A,Generative AI & Prompt Engineering Lab,1,Lab,Elective
+AIML,2025,6,1BAIL607B,MLOps & Model Deployment Lab,1,Lab,Elective
+AIML,2025,6,1BPJ606,Major Project Phase-I,2,Project,Mandatory
+AIML,2025,7,1BAI701,Generative AI & Large Language Models,4,Core,Mandatory
+AIML,2025,7,1BAI702,Big Data Analytics,4,Core,Mandatory
+AIML,2025,7,1BAI703A,Speech & Video Analytics,3,PEC,Elective
+AIML,2025,7,1BAI703B,Explainable & Responsible AI,3,PEC,Elective
+AIML,2025,7,1BAI704A,Robotics & Autonomous Systems,3,PEC,Elective
+AIML,2025,7,1BAI704B,AI Security & Privacy,3,PEC,Elective
+AIML,2025,7,1BAI705A,Python for AI (Open Elective),3,OEC,Elective
+AIML,2025,7,1BAI705B,AI in Healthcare (Open Elective),3,OEC,Elective
+AIML,2025,7,1BPJ706,Major Project Phase-II,7,Project,Mandatory
+AIML,2025,8,1BAI801A,Professional Elective Course (Online / NPTEL),3,PEC,Elective
+AIML,2025,8,1BAI802A,Open Elective Course (Online / NPTEL),3,OEC,Elective
+AIML,2025,8,1BINT803,Internship (Industry / Research),10,Internship,Mandatory
