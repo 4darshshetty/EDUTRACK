@@ -21,8 +21,13 @@ class UserResponse(BaseModel):
     email: EmailStr
     role: str
     status: str
+
     usn: str | None = None
     department: str | None = None
+    branch: str | None = None
+    scheme_year: int | None = None
+    current_semester: int | None = None
+    entry_type: str | None = None
 
     model_config = ConfigDict(from_attributes=True)
 

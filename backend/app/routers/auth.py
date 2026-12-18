@@ -34,6 +34,10 @@ def build_token_response(user: User) -> TokenResponse:
             status=user.status.value,
             usn=user.usn,
             department=user.department,
+            branch=user.branch,
+            scheme_year=user.scheme_year,
+            current_semester=user.current_semester,
+            entry_type=user.entry_type,
         ),
     )
 
@@ -48,7 +52,6 @@ async def register_student(data: StudentRegister):
     email = str(data.email).lower().strip()
     usn = data.usn.strip().upper()
 
-    # Verify student identity against the college master roster.
     roster_student = await StudentRoster.find_one(
         StudentRoster.usn == usn
     )
@@ -59,9 +62,7 @@ async def register_student(data: StudentRegister):
             detail="USN not found in the college student roster. Please contact your college administrator.",
         )
 
-    existing_email = await User.find_one(
-        User.email == email
-    )
+    existing_email = await User.find_one(User.email == email)
 
     if existing_email:
         raise HTTPException(
@@ -69,9 +70,7 @@ async def register_student(data: StudentRegister):
             detail="Email already registered",
         )
 
-    existing_usn = await User.find_one(
-        User.usn == usn
-    )
+    existing_usn = await User.find_one(User.usn == usn)
 
     if existing_usn:
         raise HTTPException(
@@ -85,6 +84,10 @@ async def register_student(data: StudentRegister):
         password_hash=hash_password(data.password),
         usn=usn,
         department=roster_student.department,
+        branch=roster_student.branch,
+        scheme_year=roster_student.scheme_year,
+        current_semester=None,
+        entry_type=roster_student.entry_type,
         role=UserRole.STUDENT,
     )
 

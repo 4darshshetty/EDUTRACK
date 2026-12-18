@@ -29,8 +29,12 @@ class User(Document):
     usn: str | None = None
     department: str | None = None
     branch: str | None = None
+
     scheme_year: int | None = Field(default=None, ge=2022, le=2025)
     current_semester: int | None = Field(default=None, ge=1, le=8)
+
+    # REGULAR or DIPLOMA (Lateral Entry)
+    entry_type: str | None = None
 
     created_at: datetime = Field(
         default_factory=lambda: datetime.now(timezone.utc)
@@ -53,4 +57,3 @@ class User(Document):
                 sparse=True,
             ),
         ]
-

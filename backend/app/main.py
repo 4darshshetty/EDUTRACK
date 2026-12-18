@@ -9,6 +9,7 @@ from app.core.config import settings
 from app.models.user import User
 from app.models.student_roster import StudentRoster
 from app.models.academic_result import AcademicResult
+from app.models.subject_master import SubjectMaster
 from app.routers.auth import router as auth_router
 from app.routers.profile import router as profile_router
 from app.routers.admin import router as admin_router
@@ -31,7 +32,12 @@ async def lifespan(app: FastAPI):
 
         await init_beanie(
             database=database,
-            document_models=[User, StudentRoster, AcademicResult]
+            document_models=[
+    User,
+    StudentRoster,
+    AcademicResult,
+    SubjectMaster
+]
         )
 
         app.state.mongodb_client = client
